@@ -1,0 +1,7 @@
+title: StealthDeck
+description: Guides for StealthDeck, an unofficial companion for Star Citizen.
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false

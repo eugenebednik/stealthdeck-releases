@@ -12,7 +12,7 @@
 
 ## What it is
 
-StealthDeck is a program for your computer. It runs beside the game and shows a deck on any screen you have: in a window, on a second monitor, or on a touchscreen. It has an app for phones and tablets too.
+StealthDeck is a program for your computer. It runs beside the game and shows a deck on any screen you have: in a window, on a second monitor, or on a touchscreen. An app for your phones and tablets is coming soon.
 
 It gets its readings from Game Telemetry, a setting in Star Citizen that you switch on yourself. It changes no game files, and it knows only what the game tells about you and your own ship.
 
@@ -53,7 +53,9 @@ A warning flashes on every screen: low altitude, pull up, collision, missile and
 <img src="pictures/warning-pull-up.png" width="49%" alt="An MFD that warns: Pull up, with a red cross over the whole display.">
 </p>
 
-### On your phone and tablet
+More from a real flight is on the website: [stealthdeck.app/gallery](https://stealthdeck.app/gallery/#real-flight).
+
+### Coming soon: on your phone and tablet
 
 <p>
 <img src="pictures/phone-glass-panel.jpg" width="32%" alt="The Glass panel on an iPhone.">
@@ -63,9 +65,17 @@ A warning flashes on every screen: low altitude, pull up, collision, missile and
 
 ## Download
 
-**Not out yet: the first version comes soon**, for Windows, Mac and Linux. You will get it here. The app for iPhone, iPad and Android is on its way to the stores. [stealthdeck.app](https://stealthdeck.app/get/) shows what is out.
+Open the [newest release](https://github.com/eugenebednik/stealthdeck-releases/releases/latest). Under **Assets**, pick the file for your computer:
+
+| Your computer | File |
+|---|---|
+| Windows | the one that ends in `x64-setup.exe` |
+| Mac (macOS 13 or later) | the one that ends in `universal.dmg` |
+| Ubuntu, Debian and others that use `.deb` files, with an Intel or AMD processor | the one that ends in `.deb` |
 
 The game itself runs on Windows. StealthDeck can run on the same PC, or on another computer in your home that reads the game over your home network.
+
+The app for iPhone, iPad and Android is on its way to the stores. [stealthdeck.app](https://stealthdeck.app/get/) shows what is out.
 
 ## Before you install it
 
@@ -78,7 +88,7 @@ The game itself runs on Windows. StealthDeck can run on the same PC, or on anoth
 
 ## Help
 
-- [Help pages](https://stealthdeck.app/help/), in 11 languages.
+- [How-to guides](https://eugenebednik.github.io/stealthdeck-releases/), in 11 languages.
 - Something doesn't work, or you have an idea: tell me on the [Feedback page](https://stealthdeck.app/feedback/). Only I can read it. Please don't open an issue here for it: everyone can read those.
 - Questions, also about your data, licences and source code: write to me on the [Contact page](https://stealthdeck.app/contact/).
 

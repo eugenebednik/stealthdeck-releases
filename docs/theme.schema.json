@@ -1,0 +1,788 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StealthDeck theme",
+  "description": "A StealthDeck theme: how StealthDeck looks on a phone or tablet. Only \"stealthdeck\" and \"name\" are needed; everything left out comes from Deep Space, one of the themes in StealthDeck. A theme only describes looks: it cannot run anything, reach the internet or press anything in the game. The full description is docs/themes.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "stealthdeck",
+    "name"
+  ],
+  "properties": {
+    "stealthdeck": {
+      "const": "theme",
+      "description": "Says this is a StealthDeck theme. Always \"theme\"."
+    },
+    "version": {
+      "const": 1,
+      "description": "The version of this format: 1. Leave it out and StealthDeck reads 1."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "pattern": "\\S",
+      "description": "The theme's name, as players see it: 1 to 40 characters. If the name is taken, StealthDeck adds \" 2\", \" 3\" and so on."
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 60,
+      "description": "Who made the theme: up to 60 characters."
+    },
+    "about": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "One sentence about the theme: up to 200 characters."
+    },
+    "colours": {
+      "description": "The colour set. Write \"colours\", not \"colors\".",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "accent": {
+          "$ref": "#/$defs/colour",
+          "description": "Highlights: the selected tab, the hologram, and the bar of a reading without limits. Deep Space: #62E3FF."
+        },
+        "on": {
+          "$ref": "#/$defs/colour",
+          "description": "Things that are on, and readings within their limits. Deep Space: #5BD98F (green)."
+        },
+        "moving": {
+          "$ref": "#/$defs/colour",
+          "description": "Something under way, such as landing gear on its way down or quantum travel. Make it look different from on. Deep Space: #7CC4FF (light blue)."
+        },
+        "text": {
+          "$ref": "#/$defs/colour",
+          "description": "Main text, and readings without limits. Keep it easy to read on the tiles. Deep Space: #EEF3FF."
+        },
+        "dim": {
+          "$ref": "#/$defs/colour",
+          "description": "Tile names, units and hints. Deep Space: #9AA6C0."
+        },
+        "off": {
+          "$ref": "#/$defs/colour",
+          "description": "The word and the light of something that is off. Make it look different from on. Deep Space: #EE7480 (soft red)."
+        },
+        "caution": {
+          "$ref": "#/$defs/colour",
+          "description": "A reading past its warning level, such as fuel below half. Deep Space: #FFC15A (amber)."
+        },
+        "ground": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour behind everything. Deep Space: #03050C."
+        },
+        "warning": {
+          "$ref": "#/$defs/colour",
+          "description": "A reading past its danger level, and problems: the game refused a press, no connection. Deep Space: #FF5C6C (red)."
+        }
+      }
+    },
+    "background": {
+      "description": "What is behind the tiles.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "description": "What sort of background: \"stars\", \"nebula\", \"planet\", \"plain\" (one colour), \"gradient\" (two colours), \"picture\" (a still picture or a moving GIF) or \"video\" (loops without sound). Deep Space: \"stars\".",
+          "type": "string",
+          "enum": [
+            "stars",
+            "nebula",
+            "planet",
+            "plain",
+            "gradient",
+            "picture",
+            "video"
+          ]
+        },
+        "file": {
+          "description": "The picture (for \"picture\") or the video (for \"video\"): a file in the theme's folder, such as \"pictures/sunset.png\". Written from the theme's folder, with / between folders, such as \"pictures/sunset.png\". It may not start with /, contain .., or be a web address: StealthDeck never downloads anything.",
+          "anyOf": [
+            {
+              "$ref": "#/$defs/picturePath"
+            },
+            {
+              "$ref": "#/$defs/videoPath"
+            }
+          ]
+        },
+        "fit": {
+          "description": "How the picture fills the screen: \"fill\" (covers the screen, the edges may be cut), \"fit\" (all of it shows, with bars), \"tile\" (repeats) or \"centre\". Deep Space: \"fill\".",
+          "type": "string",
+          "enum": [
+            "fill",
+            "fit",
+            "tile",
+            "centre"
+          ]
+        },
+        "darken": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 90,
+          "description": "Darkens the background so text stays readable, in percent: 0 to 90. A busy picture reads well at 20 to 40. Deep Space: 0."
+        },
+        "blur": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "Blurs the background: 0 is sharp, 40 is very blurred. Deep Space: 0."
+        },
+        "colour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of \"plain\", or the first colour of \"gradient\". Deep Space: the ground colour."
+        },
+        "colour2": {
+          "$ref": "#/$defs/colour",
+          "description": "The second colour of \"gradient\"."
+        },
+        "direction": {
+          "$ref": "#/$defs/direction",
+          "description": "Which way the gradient runs: \"down\", \"up\", \"left\", \"right\" or \"diagonal\". Deep Space: \"down\"."
+        },
+        "motion": {
+          "type": "boolean",
+          "description": "Whether stars drift and videos play: true or false. false saves battery. Deep Space: true."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "picture"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "file"
+            ],
+            "properties": {
+              "file": {
+                "$ref": "#/$defs/picturePath"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "video"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "file"
+            ],
+            "properties": {
+              "file": {
+                "$ref": "#/$defs/videoPath"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "fonts": {
+      "description": "The fonts.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/font",
+          "description": "Tile names, state words, everything but numbers. Deep Space: \"Inter\"."
+        },
+        "numbers": {
+          "$ref": "#/$defs/font",
+          "description": "Readings such as speed and fuel. Deep Space: \"JetBrains Mono\"."
+        },
+        "titles": {
+          "$ref": "#/$defs/font",
+          "description": "The layout's name at the top of the screen. Deep Space: \"Space Grotesk\"."
+        },
+        "capitals": {
+          "type": "boolean",
+          "description": "Writes tile names in CAPITALS: true or false. Deep Space: false."
+        }
+      }
+    },
+    "tiles": {
+      "$ref": "#/$defs/stateLook",
+      "description": "How every tile looks."
+    },
+    "buttons": {
+      "$ref": "#/$defs/stateLook",
+      "description": "Changes for tiles that can be pressed."
+    },
+    "readings": {
+      "$ref": "#/$defs/stateLook",
+      "description": "Changes for tiles that only show a value."
+    },
+    "styles": {
+      "description": "Named looks a single button can use, such as \"big-red\": up to 32. A name is 1 to 24 small letters, digits and -. A button picks one under Style in StealthDeck.",
+      "type": "object",
+      "maxProperties": 32,
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]{1,24}$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/stateLook"
+      }
+    }
+  },
+  "$defs": {
+    "colour": {
+      "description": "A colour: # and 3, 6 or 8 digits and letters A to F, such as \"#FF3EA5\" (with 8, the last two make it see-through: 00 invisible, FF solid), or one of the 148 colour names of the web in small letters, such as \"hotpink\".",
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^#(?:[0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$"
+        },
+        {
+          "type": "string",
+          "enum": [
+            "aliceblue",
+            "antiquewhite",
+            "aqua",
+            "aquamarine",
+            "azure",
+            "beige",
+            "bisque",
+            "black",
+            "blanchedalmond",
+            "blue",
+            "blueviolet",
+            "brown",
+            "burlywood",
+            "cadetblue",
+            "chartreuse",
+            "chocolate",
+            "coral",
+            "cornflowerblue",
+            "cornsilk",
+            "crimson",
+            "cyan",
+            "darkblue",
+            "darkcyan",
+            "darkgoldenrod",
+            "darkgray",
+            "darkgreen",
+            "darkgrey",
+            "darkkhaki",
+            "darkmagenta",
+            "darkolivegreen",
+            "darkorange",
+            "darkorchid",
+            "darkred",
+            "darksalmon",
+            "darkseagreen",
+            "darkslateblue",
+            "darkslategray",
+            "darkslategrey",
+            "darkturquoise",
+            "darkviolet",
+            "deeppink",
+            "deepskyblue",
+            "dimgray",
+            "dimgrey",
+            "dodgerblue",
+            "firebrick",
+            "floralwhite",
+            "forestgreen",
+            "fuchsia",
+            "gainsboro",
+            "ghostwhite",
+            "gold",
+            "goldenrod",
+            "gray",
+            "green",
+            "greenyellow",
+            "grey",
+            "honeydew",
+            "hotpink",
+            "indianred",
+            "indigo",
+            "ivory",
+            "khaki",
+            "lavender",
+            "lavenderblush",
+            "lawngreen",
+            "lemonchiffon",
+            "lightblue",
+            "lightcoral",
+            "lightcyan",
+            "lightgoldenrodyellow",
+            "lightgray",
+            "lightgreen",
+            "lightgrey",
+            "lightpink",
+            "lightsalmon",
+            "lightseagreen",
+            "lightskyblue",
+            "lightslategray",
+            "lightslategrey",
+            "lightsteelblue",
+            "lightyellow",
+            "lime",
+            "limegreen",
+            "linen",
+            "magenta",
+            "maroon",
+            "mediumaquamarine",
+            "mediumblue",
+            "mediumorchid",
+            "mediumpurple",
+            "mediumseagreen",
+            "mediumslateblue",
+            "mediumspringgreen",
+            "mediumturquoise",
+            "mediumvioletred",
+            "midnightblue",
+            "mintcream",
+            "mistyrose",
+            "moccasin",
+            "navajowhite",
+            "navy",
+            "oldlace",
+            "olive",
+            "olivedrab",
+            "orange",
+            "orangered",
+            "orchid",
+            "palegoldenrod",
+            "palegreen",
+            "paleturquoise",
+            "palevioletred",
+            "papayawhip",
+            "peachpuff",
+            "peru",
+            "pink",
+            "plum",
+            "powderblue",
+            "purple",
+            "rebeccapurple",
+            "red",
+            "rosybrown",
+            "royalblue",
+            "saddlebrown",
+            "salmon",
+            "sandybrown",
+            "seagreen",
+            "seashell",
+            "sienna",
+            "silver",
+            "skyblue",
+            "slateblue",
+            "slategray",
+            "slategrey",
+            "snow",
+            "springgreen",
+            "steelblue",
+            "tan",
+            "teal",
+            "thistle",
+            "tomato",
+            "turquoise",
+            "violet",
+            "wheat",
+            "white",
+            "whitesmoke",
+            "yellow",
+            "yellowgreen"
+          ]
+        }
+      ]
+    },
+    "picturePath": {
+      "description": "A picture file in the theme's folder: PNG, JPEG, WebP, GIF (also moving) or SVG, at most 40 MB and 8192 x 8192. Written from the theme's folder, with / between folders, such as \"pictures/sunset.png\". It may not start with /, contain .., or be a web address: StealthDeck never downloads anything.",
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200,
+      "pattern": "^(?![/\\\\])(?!.*\\.\\.)(?!.*[\\\\:])[^\\u0000-\\u001F\\u007F]+\\.(?:[Pp][Nn][Gg]|[Jj][Pp][Gg]|[Jj][Pp][Ee][Gg]|[Ww][Ee][Bb][Pp]|[Gg][Ii][Ff]|[Ss][Vv][Gg])$"
+    },
+    "videoPath": {
+      "description": "A video file in the theme's folder: MP4 (H.264 or HEVC), at most 100 MB and 60 seconds. It loops without sound. Written from the theme's folder, with / between folders, such as \"pictures/sunset.png\". It may not start with /, contain .., or be a web address: StealthDeck never downloads anything.",
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200,
+      "pattern": "^(?![/\\\\])(?!.*\\.\\.)(?!.*[\\\\:])[^\\u0000-\\u001F\\u007F]+\\.(?:[Mm][Pp]4)$"
+    },
+    "fontPath": {
+      "description": "A font file in the theme's folder: TTF or OTF, at most 10 MB, such as \"fonts/MyFont.ttf\". Written from the theme's folder, with / between folders, such as \"pictures/sunset.png\". It may not start with /, contain .., or be a web address: StealthDeck never downloads anything.",
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200,
+      "pattern": "^(?![/\\\\])(?!.*\\.\\.)(?!.*[\\\\:])[^\\u0000-\\u001F\\u007F]+\\.(?:[Tt][Tt][Ff]|[Oo][Tt][Ff])$"
+    },
+    "fontName": {
+      "description": "A font that comes with StealthDeck, free to use and share: \"Inter\" (clean and modern), \"Space Grotesk\" (modern, with character), \"JetBrains Mono\" (even-width numbers, like a code editor), \"Nunito\" (soft and rounded), \"Orbitron\" (wide science-fiction capitals), \"Press Start 2P\" (pixels, like an 80s arcade), \"VT323\" (an old computer terminal), \"DSEG7\" (the digits of an LCD clock: digits and a few letters only, use it for numbers), \"Big Shoulders Stencil\" (stencilled military markings).",
+      "type": "string",
+      "enum": [
+        "Inter",
+        "Space Grotesk",
+        "JetBrains Mono",
+        "Nunito",
+        "Orbitron",
+        "Press Start 2P",
+        "VT323",
+        "DSEG7",
+        "Big Shoulders Stencil"
+      ]
+    },
+    "font": {
+      "description": "A font that comes with StealthDeck, written exactly as its name, or a font file (.ttf or .otf) in the theme's folder.",
+      "anyOf": [
+        {
+          "$ref": "#/$defs/fontName"
+        },
+        {
+          "$ref": "#/$defs/fontPath"
+        }
+      ]
+    },
+    "direction": {
+      "description": "Which way a gradient runs: \"down\", \"up\", \"left\", \"right\" or \"diagonal\".",
+      "type": "string",
+      "enum": [
+        "down",
+        "up",
+        "left",
+        "right",
+        "diagonal"
+      ]
+    },
+    "iconName": {
+      "description": "An icon drawn for StealthDeck, free to use and share.",
+      "type": "string",
+      "enum": [
+        "landing-gear",
+        "lights",
+        "doors",
+        "lock",
+        "unlock",
+        "ramp",
+        "shields",
+        "power",
+        "engines",
+        "weapons",
+        "missiles",
+        "quantum",
+        "radar",
+        "fuel",
+        "heat",
+        "fan",
+        "speed",
+        "cruise",
+        "vtol",
+        "coupled",
+        "eye",
+        "star",
+        "warning",
+        "bolt"
+      ]
+    },
+    "look": {
+      "description": "A look for one state: the same keys as a look, without on, off, moving and none.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "surface": {
+          "description": "What the tile is made of: \"glass\" (see-through, blurred), \"frosted\" (more blur), \"solid\" (one colour), \"gradient\" (two colours that blend), \"picture\" (a picture stretched over the tile), \"outline\" (only the edge), \"none\" (no tile, only its words) or \"metal\" (dark, blasted metal with cut corners and light on its edges; a button is a key in a slot). Deep Space: \"frosted\".",
+          "type": "string",
+          "enum": [
+            "glass",
+            "frosted",
+            "solid",
+            "gradient",
+            "picture",
+            "outline",
+            "none",
+            "metal"
+          ]
+        },
+        "colour": {
+          "$ref": "#/$defs/colour",
+          "description": "The fill of a solid tile, the metal of a metal one (never see-through), the tint of glass and frosted glass, or the first colour of a gradient. Deep Space: white at 10%."
+        },
+        "colour2": {
+          "$ref": "#/$defs/colour",
+          "description": "The second colour of a gradient."
+        },
+        "direction": {
+          "$ref": "#/$defs/direction",
+          "description": "Which way the gradient runs: \"down\", \"up\", \"left\", \"right\" or \"diagonal\". Deep Space: \"down\"."
+        },
+        "picture": {
+          "$ref": "#/$defs/picturePath",
+          "description": "The picture of a tile whose surface is \"picture\", stretched over the tile. A picture file in the theme's folder, such as \"pictures/metal.png\"."
+        },
+        "corners": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "How round the corners are: 0 is square, 40 is a pill. On metal: how far they are cut, at most 16. Deep Space: 22."
+        },
+        "edge": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8,
+          "description": "How wide the edge line is: 0 is no edge, 8 is thick. Deep Space: 1."
+        },
+        "edgeColour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of the edge line. Deep Space: white at 13%."
+        },
+        "raised": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10,
+          "description": "Makes the tile stand up like a real button, lit from the top left: 0 is flat, 10 stands up most. Metal has no raised, shadow or glow. Deep Space: 0."
+        },
+        "shadow": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "A soft shadow under the tile: 0 is none, 40 is large. Deep Space: 14."
+        },
+        "glow": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "A halo around the tile in its state's colour: 0 is none, 40 is large. Deep Space: 0, and 12 when on."
+        },
+        "light": {
+          "description": "How a button shows its state: \"dot\" (a small light), \"bar\" (a strip along the bottom), \"ring\" (the edge lights up), \"fill\" (the whole tile lights up), \"line\" (a line below the word: whole when on, dashes while changing, a short open mark when off, dots with no reading) or \"none\". Deep Space: \"dot\".",
+          "type": "string",
+          "enum": [
+            "dot",
+            "bar",
+            "ring",
+            "fill",
+            "line",
+            "none"
+          ]
+        },
+        "press": {
+          "description": "What a press looks like: \"sink\" (pushed in), \"flash\", \"dim\" or \"none\". Deep Space: \"sink\".",
+          "type": "string",
+          "enum": [
+            "sink",
+            "flash",
+            "dim",
+            "none"
+          ]
+        },
+        "textColour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of the tile's words and value. Deep Space: the text colour of the colour set."
+        },
+        "textSize": {
+          "description": "How big the tile's words and value are: \"small\", \"normal\", \"large\" or \"huge\". Deep Space: \"normal\".",
+          "type": "string",
+          "enum": [
+            "small",
+            "normal",
+            "large",
+            "huge"
+          ]
+        },
+        "align": {
+          "description": "Where the words sit: \"left\" or \"centre\". Deep Space: \"left\".",
+          "type": "string",
+          "enum": [
+            "left",
+            "centre"
+          ]
+        },
+        "font": {
+          "$ref": "#/$defs/font",
+          "description": "A font for this look's words, instead of the theme's font for words."
+        },
+        "readout": {
+          "description": "Where readings and state words stand: \"plain\" (on the tile) or \"screen\" (on a small screen set into the tile; the name stays on the tile). Deep Space: \"plain\".",
+          "type": "string",
+          "enum": [
+            "plain",
+            "screen"
+          ]
+        },
+        "screenColour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of the small screens, never see-through. Deep Space: #020303."
+        },
+        "lines": {
+          "description": "Saw-tooth lines, as on a stealth aircraft, on metal: \"none\" or \"stealth\" (in the upper edge of wide tiles that show one reading, and, set in tiles, above and below all tiles on a computer or tablet). Deep Space: \"none\".",
+          "type": "string",
+          "enum": [
+            "none",
+            "stealth"
+          ]
+        }
+      }
+    },
+    "stateLook": {
+      "description": "A look: how a tile is drawn. Every key is optional; what is left out comes from the look before it (Deep Space, then tiles, then buttons or readings, then the tile's style, then the tile's own look). on, off, moving and none hold changes for one state.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "surface": {
+          "description": "What the tile is made of: \"glass\" (see-through, blurred), \"frosted\" (more blur), \"solid\" (one colour), \"gradient\" (two colours that blend), \"picture\" (a picture stretched over the tile), \"outline\" (only the edge), \"none\" (no tile, only its words) or \"metal\" (dark, blasted metal with cut corners and light on its edges; a button is a key in a slot). Deep Space: \"frosted\".",
+          "type": "string",
+          "enum": [
+            "glass",
+            "frosted",
+            "solid",
+            "gradient",
+            "picture",
+            "outline",
+            "none",
+            "metal"
+          ]
+        },
+        "colour": {
+          "$ref": "#/$defs/colour",
+          "description": "The fill of a solid tile, the metal of a metal one (never see-through), the tint of glass and frosted glass, or the first colour of a gradient. Deep Space: white at 10%."
+        },
+        "colour2": {
+          "$ref": "#/$defs/colour",
+          "description": "The second colour of a gradient."
+        },
+        "direction": {
+          "$ref": "#/$defs/direction",
+          "description": "Which way the gradient runs: \"down\", \"up\", \"left\", \"right\" or \"diagonal\". Deep Space: \"down\"."
+        },
+        "picture": {
+          "$ref": "#/$defs/picturePath",
+          "description": "The picture of a tile whose surface is \"picture\", stretched over the tile. A picture file in the theme's folder, such as \"pictures/metal.png\"."
+        },
+        "corners": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "How round the corners are: 0 is square, 40 is a pill. On metal: how far they are cut, at most 16. Deep Space: 22."
+        },
+        "edge": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8,
+          "description": "How wide the edge line is: 0 is no edge, 8 is thick. Deep Space: 1."
+        },
+        "edgeColour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of the edge line. Deep Space: white at 13%."
+        },
+        "raised": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10,
+          "description": "Makes the tile stand up like a real button, lit from the top left: 0 is flat, 10 stands up most. Metal has no raised, shadow or glow. Deep Space: 0."
+        },
+        "shadow": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "A soft shadow under the tile: 0 is none, 40 is large. Deep Space: 14."
+        },
+        "glow": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40,
+          "description": "A halo around the tile in its state's colour: 0 is none, 40 is large. Deep Space: 0, and 12 when on."
+        },
+        "light": {
+          "description": "How a button shows its state: \"dot\" (a small light), \"bar\" (a strip along the bottom), \"ring\" (the edge lights up), \"fill\" (the whole tile lights up), \"line\" (a line below the word: whole when on, dashes while changing, a short open mark when off, dots with no reading) or \"none\". Deep Space: \"dot\".",
+          "type": "string",
+          "enum": [
+            "dot",
+            "bar",
+            "ring",
+            "fill",
+            "line",
+            "none"
+          ]
+        },
+        "press": {
+          "description": "What a press looks like: \"sink\" (pushed in), \"flash\", \"dim\" or \"none\". Deep Space: \"sink\".",
+          "type": "string",
+          "enum": [
+            "sink",
+            "flash",
+            "dim",
+            "none"
+          ]
+        },
+        "textColour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of the tile's words and value. Deep Space: the text colour of the colour set."
+        },
+        "textSize": {
+          "description": "How big the tile's words and value are: \"small\", \"normal\", \"large\" or \"huge\". Deep Space: \"normal\".",
+          "type": "string",
+          "enum": [
+            "small",
+            "normal",
+            "large",
+            "huge"
+          ]
+        },
+        "align": {
+          "description": "Where the words sit: \"left\" or \"centre\". Deep Space: \"left\".",
+          "type": "string",
+          "enum": [
+            "left",
+            "centre"
+          ]
+        },
+        "font": {
+          "$ref": "#/$defs/font",
+          "description": "A font for this look's words, instead of the theme's font for words."
+        },
+        "readout": {
+          "description": "Where readings and state words stand: \"plain\" (on the tile) or \"screen\" (on a small screen set into the tile; the name stays on the tile). Deep Space: \"plain\".",
+          "type": "string",
+          "enum": [
+            "plain",
+            "screen"
+          ]
+        },
+        "screenColour": {
+          "$ref": "#/$defs/colour",
+          "description": "The colour of the small screens, never see-through. Deep Space: #020303."
+        },
+        "lines": {
+          "description": "Saw-tooth lines, as on a stealth aircraft, on metal: \"none\" or \"stealth\" (in the upper edge of wide tiles that show one reading, and, set in tiles, above and below all tiles on a computer or tablet). Deep Space: \"none\".",
+          "type": "string",
+          "enum": [
+            "none",
+            "stealth"
+          ]
+        },
+        "on": {
+          "$ref": "#/$defs/look",
+          "description": "Changes while the button is on, such as landing gear down. The state's colour is the colour \"on\"."
+        },
+        "off": {
+          "$ref": "#/$defs/look",
+          "description": "Changes while the button is off. The state's colour is the off colour."
+        },
+        "moving": {
+          "$ref": "#/$defs/look",
+          "description": "Changes while something is changing, such as landing gear on its way down. The state's colour is the moving colour."
+        },
+        "none": {
+          "$ref": "#/$defs/look",
+          "description": "Changes while there is no reading, such as when the ship has no such part. The state's colour is the dim colour."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StealthDeck layout",
+  "description": "A StealthDeck layout: which tiles a phone or tablet shows, in reading order, and how each button is designed. It is added to StealthDeck with Add from file or inside a .stealthdeck file, and gets a new id there. The full description is docs/themes.md, \"Buttons a player designs\".",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "stealthdeck",
+    "name",
+    "size",
+    "tiles"
+  ],
+  "properties": {
+    "stealthdeck": {
+      "const": "layout",
+      "description": "Says this is a StealthDeck layout. Always \"layout\"."
+    },
+    "version": {
+      "const": 1,
+      "description": "The version of this format: 1. Leave it out and StealthDeck reads 1."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "pattern": "\\S",
+      "description": "The layout's name, shown at the top of the screen and on its tab: 1 to 40 characters. If the name is taken, StealthDeck adds \" 2\", \" 3\" and so on."
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "phone",
+        "tablet",
+        "computer",
+        "wide"
+      ],
+      "description": "\"phone\" (2 columns), \"tablet\" (4 columns), \"computer\" (6 columns: the Deck in StealthDeck on the computer, never a phone or tablet) or \"wide\" (10 columns: a wide touchscreen under the monitor, 2560 x 720, where the Deck on another screen shows tiles)."
+    },
+    "moments": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "examples": [
+          "combat",
+          "quantum",
+          "landing",
+          "onFoot"
+        ]
+      },
+      "description": "Optional. The moments of the game in which a phone, a tablet or the Deck shows this screen by itself: \"combat\", \"quantum\" (quantum travel), \"landing\" or \"onFoot\". It only changes what is shown; it never presses anything. StealthDeck passes over a word it does not know."
+    },
+    "speedUnit": {
+      "type": "string",
+      "enum": [
+        "m/s",
+        "km/h",
+        "mph"
+      ],
+      "description": "Optional. The unit of the limits on tiles that show speed. Leave it out for \"m/s\". StealthDeck turns those limits into the unit the player chose in Settings when the layout is added."
+    },
+    "tiles": {
+      "description": "The tiles, in reading order: left to right, then top to bottom. StealthDeck packs them closely. At most 48. Each tile's id must be different.",
+      "type": "array",
+      "maxItems": 48,
+      "items": {
+        "$ref": "#/$defs/tile"
+      }
+    }
+  },
+  "$defs": {
+    "tile": {
+      "description": "One tile: a reading, or a button when its reading can be changed with a press or it sends an action of its own. It needs an id and a field, or an id and sends; everything else may be left out.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "A name for the tile, different from every other tile's in this layout, such as \"gear\". Players do not see it."
+        },
+        "field": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "description": "The reading the tile shows. A field id: a value the game sends, from the game's field catalog, such as \"gear\", \"lights\", \"speed\", \"radar_alt\", \"heading\", \"h2_fuel\", \"qt_fuel\", \"ifcs_coupled\" or \"doors_open\". It may be left out (or null) only when sends names a game action."
+        },
+        "w": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ],
+          "description": "How many columns wide: 1 or 2. Leave it out for 1."
+        },
+        "h": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3
+          ],
+          "description": "How many rows high: 1 or 2. Leave it out for 1. Only General ship info (field \"hologram\") may be 3, and then w is 2."
+        },
+        "hold": {
+          "type": "boolean",
+          "description": "\"Hold to send\": true sends only after a 1.5 second hold, against presses by accident. Readings ignore it. Leave it out for false."
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 24,
+          "description": "The tile's own name, up to 24 characters, or null to show the reading's own name. Leave it out to show the reading's own name."
+        },
+        "sends": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "description": "The game action a press sends: a name from the game's list of actions (StealthDeck offers them under What it sends), or \"nothing\" for a tile that only shows. Leave it out to send the reading's own action. One press sends this one action, once, and only from a device whose buttons are switched on. A theme never changes it."
+        },
+        "also": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "description": "A second, smaller reading on the tile, such as \"radar_alt\" on the landing gear button. A field id: a value the game sends, from the game's field catalog, such as \"gear\", \"lights\", \"speed\", \"radar_alt\", \"heading\", \"h2_fuel\", \"qt_fuel\", \"ifcs_coupled\" or \"doors_open\"."
+        },
+        "words": {
+          "description": "The player's own words for each state, such as DOWN and UP for the landing gear. Each up to 12 characters; every key is optional.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "on": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12,
+              "description": "Shown while it is on."
+            },
+            "off": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12,
+              "description": "Shown while it is off."
+            },
+            "moving": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12,
+              "description": "Shown while it is changing."
+            },
+            "none": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12,
+              "description": "Shown while there is no reading."
+            }
+          }
+        },
+        "icon": {
+          "description": "A small picture on the tile: an icon that comes with StealthDeck, by name, or a picture file in the layout's folder.",
+          "anyOf": [
+            {
+              "$ref": "theme.schema.json#/$defs/iconName"
+            },
+            {
+              "$ref": "theme.schema.json#/$defs/picturePath"
+            }
+          ]
+        },
+        "style": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]{1,24}$",
+          "description": "A named look from the styles of the device's theme, such as \"big-red\". A theme without it draws the tile as usual."
+        },
+        "look": {
+          "$ref": "theme.schema.json#/$defs/stateLook",
+          "description": "This tile's own look, its own colours for example. It wins over the theme."
+        },
+        "limits": {
+          "description": "Where this tile's reading turns amber (warning) and red (danger), in the unit it shows, such as m for radar altitude. For speed the layout's speedUnit says the unit: m/s when it is left out. Replaces the reading's own levels. Only for a reading that is a number. On each side red is past amber, and the low side stays below the high side.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "low": {
+              "$ref": "#/$defs/limit",
+              "description": "Bad as the reading falls: amber at or below warning, red at or below danger."
+            },
+            "high": {
+              "$ref": "#/$defs/limit",
+              "description": "Bad as the reading rises: amber at or above warning, red at or above danger."
+            }
+          }
+        }
+      },
+      "if": {
+        "required": [
+          "sends"
+        ],
+        "properties": {
+          "sends": {
+            "not": {
+              "const": "nothing"
+            }
+          }
+        }
+      },
+      "else": {
+        "required": [
+          "field"
+        ],
+        "properties": {
+          "field": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "h"
+            ],
+            "properties": {
+              "h": {
+                "const": 3
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "field",
+              "w"
+            ],
+            "properties": {
+              "field": {
+                "const": "hologram"
+              },
+              "w": {
+                "const": 2
+              }
+            }
+          }
+        }
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "field"
+          ],
+          "properties": {
+            "field": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "required": [
+            "sends"
+          ],
+          "properties": {
+            "sends": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "limit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "warning": {
+          "type": "number",
+          "description": "Amber from here."
+        },
+        "danger": {
+          "type": "number",
+          "description": "Red from here."
+        }
+      }
+    }
+  }
+}
