@@ -6,7 +6,7 @@ website: https://stealthdeck.app/es/
 title: Si algo va mal
 order: 3
 summary: Qué hacer cuando StealthDeck no muestra valores, cuando un botón no hace nada o cuando un mensaje dice que algo va mal.
-translated-from: 88db5adc7579f0cf9c174446e04a5c77d26b4a9b
+translated-from: 53f4bf16e4f068b8dc0b1fc29f002d5072d02edd
 ---
 
 Busca abajo lo que ves y qué hacer. Los problemas más frecuentes están al principio.
@@ -15,7 +15,7 @@ Busca abajo lo que ves y qué hacer. Los problemas más frecuentes están al pri
 
 - **Una barra en la parte superior dice que algo va mal.** Indica lo único que hay que hacer y desaparece sola en cuanto funciona. Tus teléfonos y tabletas muestran la misma barra. Consulta [Preparar el juego](set-up-the-game.md).
 - **Dice «Conectado», pero no aparecen valores.** Entra en el mundo del juego y siéntate en tu nave: entonces verás tus valores. En el menú del juego y en sus pantallas de carga todavía no hay nada que mostrar.
-- **Funcionaba hasta que se actualizó el juego.** Puede que esta versión de StealthDeck no pueda leer la versión nueva del juego. Busca una versión nueva de StealthDeck. Si aún no hay ninguna, vuelve a mirar dentro de unos días.
+- **Funcionaba hasta que se actualizó el juego.** Puede que esta versión de StealthDeck no pueda leer la versión nueva del juego. Busca una versión nueva de StealthDeck: en **Ajustes**, haz clic en **Buscar actualizaciones**. Si aún no hay ninguna, vuelve a mirar dentro de unos días.
 - **Mis propios mosaicos no están.** Están en **A medida**. Elígelo en la parte superior del panel, o de la app en tu teléfono o tableta.
 
 ## Un botón no hace nada
@@ -140,7 +140,7 @@ Esta parte es para un teléfono o una tableta emparejados con StealthDeck en tu 
 ## Avisos por voz
 
 - **No oigo nada.** Consulta «¿No oyes nada?» en [Avisos por voz](voice-warnings.md).
-- **Habla en otro idioma.** Tu dispositivo aún no tiene una voz para tu idioma. Consulta «Añadir una voz» en [Avisos por voz](voice-warnings.md). Los estilos F/A-18 y F-16 hablan siempre en inglés.
+- **Habla en otro idioma.** Los estilos F/A-18 y F-16 hablan siempre en inglés: elige otro en **Cómo habla**. Los demás hablan el idioma que elegiste para StealthDeck.
 - **Oigo cada aviso dos veces.** Tu ordenador y un teléfono hablan a la vez. Desactívalo en uno de los dos, en **Ajustes › Avisos por voz** de ese dispositivo.
 
 ## El archivo de problemas

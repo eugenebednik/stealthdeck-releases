@@ -6,10 +6,10 @@ website: https://stealthdeck.app/de/
 title: Sprachwarnungen
 order: 2
 summary: StealthDeck sagt es laut, wenn eine Rakete kommt, der Boden nah ist oder der Treibstoff knapp wird. Wähle, wie es klingt.
-translated-from: cacad17f651aee0b62b58fd8c8f82914ec65ddd8
+translated-from: 9297cd14ac5eeda102ec75b5351bb1a39d077817
 ---
 
-StealthDeck kann dich laut warnen, damit du den Kampf im Blick behältst. Es nutzt die Stimmen, die auf deinem Computer, Handy oder Tablet schon installiert sind, und braucht kein Internet.
+StealthDeck kann dich laut warnen, damit du den Kampf im Blick behältst. Die Stimmen bringt es selbst mit: Du musst nichts installieren, und es braucht kein Internet.
 
 Sprachwarnungen sind anfangs ausgeschaltet. Sie sprechen nur: Im Spiel drücken sie nie etwas.
 
@@ -43,16 +43,18 @@ Wähle unter **Sprechweise** einen Stil. Du hörst ihn sofort.
 
 | Stil | So klingt er |
 |---|---|
+| **Kampfjet** | Eine ruhige Frau über Cockpitfunk, nach einem kurzen Ton, auf Deutsch. „Höhe, Höhe“, „Rakete, Rakete“. |
 | **F/A-18-Stil** | Eine ruhige Frau über Cockpitfunk, nach einem kurzen Ton. „Altitude, altitude“ (Höhe), „Bingo, bingo“ (Treibstoff). |
 | **F-16-Stil** | Ein lauter Mann sagt „Warning“ (Warnung), eine sanftere Frau sagt „Caution“ (Achtung), über Cockpitfunk. |
 | **Bordcomputer** | Ruhige, höfliche Sätze nach einem sanften Klang. |
 | **Kopilot** | Ein Crewmitglied, das wie ein Freund redet. |
 | **Minimal** | Ein oder zwei Wörter, einmal, leise. |
 
-Der F/A-18-Stil und der F-16-Stil sprechen immer Englisch, wie echte Cockpits. Die anderen drei sprechen die Sprache, die du für StealthDeck gewählt hast. Keiner davon ist eine Aufnahme oder Kopie der Stimme eines echten Menschen: Es sind die eigenen Stimmen deines Geräts.
+Der F/A-18-Stil und der F-16-Stil sprechen immer Englisch, wie echte Cockpits. Die anderen sprechen die Sprache, die du für StealthDeck gewählt hast.
 
-- **Stimme**: **Am besten passend** sucht eine aus, die zum Stil passt. Wähle eine andere aus der Liste, wenn sie dir besser gefällt. Der F-16-Stil hat zwei: eine für Warnungen, eine für Hinweise.
-- **Lautstärke**: wie laut die Stimme neben dem Spiel ist.
+Alle Stimmen sind KI-Stimmen, eigens für StealthDeck gemacht. Keine davon gehört einem echten Menschen oder ahmt einen nach, und keine ist eine Aufnahme aus einem echten Cockpit. Sie klingen auf jedem Gerät gleich.
+
+Mit **Lautstärke** stellst du ein, wie laut die Stimme neben dem Spiel ist.
 
 ## Wovor StealthDeck warnt
 
@@ -77,20 +79,9 @@ Die Liste ist nach Wichtigkeit geordnet: Sind zwei Warnungen fällig, kommt die 
 
 StealthDeck warnt nur vor dem, was das Spiel ihm meldet. Was dein Schiff nicht hat oder was du selbst ausgeschaltet hast, etwa die Kraftwerke, bleibt still.
 
-## Eine Stimme hinzufügen
-
-Wenn dein Gerät keine Stimme für deine Sprache hat, sagt StealthDeck dir das und nutzt eine englische, bis du eine hinzufügst. Du kannst auch eine hinzufügen, die besser klingt. Neue Stimmen erscheinen in StealthDeck von selbst.
-
-- **Windows**: Öffne in StealthDeck **Einstellungen › Sprachwarnungen**, schalte **Warnungen ansagen** ein und klick auf **Stimmen hinzufügen**. Wähle auf der Seite, die sich öffnet, wieder **Stimmen hinzufügen**, dann deine Sprache, und klick auf **Hinzufügen**.
-- **Mac**: Öffne in StealthDeck **Einstellungen › Sprachwarnungen**, schalte **Warnungen ansagen** ein und klick auf **Stimmen hinzufügen**. Dein Mac öffnet **Lesen & Sprechen** (vor macOS 26 **Gesprochene Inhalte**). Klick auf das ⓘ neben **Systemstimme** und lade die Stimmen, die dir gefallen. Unter macOS 14 oder älter öffne dort die Liste und wähle das Verwalten der Stimmen. Am besten klingen die mit dem Zusatz „erweitert“ oder „premium“.
-- **Linux**: Installiere das Programm `espeak-ng` mit der Softwareverwaltung deines Systems. Es klingt wie ein Roboter und kann kein Japanisch lesen, deshalb hören japanische Spieler dort Englisch.
-- **iPhone und iPad**: Öffne die App **Einstellungen**, dann **Bedienungshilfen › Lesen & Sprechen › Stimmen**, wähle deine Sprache und lade eine Stimme. Vor iOS 26 heißt **Lesen & Sprechen** noch **Gesprochene Inhalte**.
-- **Android**: Öffne in StealthDeck **Einstellungen**, schalte **Warnungen ansagen** ein und tipp auf **Stimmen hinzufügen**. Siehst du die Taste nicht, tipp erst auf die Stimme, die StealthDeck gerade nutzt, unter den Stilen: Die Taste steht am Ende der Liste, die sich öffnet. Installiere dann die Sprachdaten für deine Sprache. Stimmen, die das Internet brauchen, stehen nicht in der Liste von StealthDeck.
-
 ## Du hörst nichts?
 
 1. Klick auf **Testen**. Wenn du etwas hörst, funktionieren die Sprachwarnungen: Sie sprechen, sobald das Spiel eine Gefahr meldet.
 2. Wenn nicht, sieh in StealthDeck bei **Lautstärke** nach und prüf die Lautstärke deines Geräts.
 3. Öffne unter Windows **Einstellungen › System › Sound › Lautstärkemixer** und prüf, dass StealthDeck nicht stummgeschaltet ist und über dein Headset läuft.
-4. Wähle eine andere Stimme aus der Liste.
-5. Auf einem Handy oder Tablet: Prüf, ob StealthDeck auf dem Computer aktuell ist. Wenn nicht, sagt die App es dir.
+4. Auf einem Handy oder Tablet: Prüf, ob StealthDeck auf dem Computer aktuell ist. Wenn nicht, sagt die App es dir.

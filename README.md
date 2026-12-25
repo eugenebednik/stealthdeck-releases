@@ -22,6 +22,8 @@ The deck has three modes, and you can change between them at any time:
 - **MFDs.** The square displays of a fighter jet, up to eight of them. Each one can also have a window of its own, over the game or on another monitor.
 - **Custom.** Tiles that you arrange yourself with drag and drop. It comes with nine looks, and you can make your own.
 
+It comes in 11 languages: English, Français, Español, Deutsch, Nederlands, 한국어, 日本語, Русский, Українська, 简体中文 and 繁體中文.
+
 ### MFDs
 
 ![StealthDeck's window in the mode MFDs: heart rate, ten caution lights and gravity at the top, and three square displays below for flight, quantum travel and shields.](pictures/mfds.jpg)
@@ -46,7 +48,7 @@ Over the game, or on another screen. The words at the end are yours to change.
 
 ### It warns you
 
-A warning flashes on every screen: low altitude, pull up, collision, missile and more. StealthDeck can also say it out loud, in five styles, from an F/A-18's cockpit to a friendly copilot. The voice stays off until you switch it on.
+A warning flashes on every screen: low altitude, pull up, collision, missile and more. StealthDeck can also say it out loud, in your language and with voices of its own, from a fighter jet's cockpit to a friendly copilot. The voice stays off until you switch it on.
 
 <p>
 <img src="pictures/warning-low-altitude.png" width="49%" alt="An MFD that warns: Low altitude, ground in 48 seconds.">
@@ -83,7 +85,7 @@ The app for iPhone, iPad and Android is on its way to the stores. [stealthdeck.a
 - **What it needs.** Game Telemetry switched on in the game's options. StealthDeck shows you where, step by step, the first time you open it.
 - **What it can't do.** It shows only what the game tells. It knows nothing about other players, and it does not change the game or its files.
 - **Where your data goes.** Your readings stay on your own devices, on your home network: from the game to StealthDeck, and from there to the phones and tablets you paired. StealthDeck never sends them to the internet, to me or to other players, and there is no account. Between StealthDeck and your paired phones and tablets the connection is encrypted. When StealthDeck runs on another computer than the game, or a phone connects straight to the game, that connection is the game's own, and it is not encrypted: use it only on a home network you trust.
-- **What it uses the internet for.** To look for a new version of StealthDeck, and to send a report you wrote about a problem, only when you press Send. A report never holds your game's readings. On Windows, Microsoft's WebView2 draws StealthDeck's window, and it sends Microsoft data about itself. You can read all of it in the [privacy policy](https://stealthdeck.app/privacy).
+- **What it uses the internet for.** To look for a new version of StealthDeck and get it, and to send a report you wrote about a problem, only when you press Send. A report never holds your game's readings. On Windows, Microsoft's WebView2 draws StealthDeck's window, and it sends Microsoft data about itself. You can read all of it in the [privacy policy](https://stealthdeck.app/privacy).
 - **The terms.** By installing or using StealthDeck, you agree to its [terms of use](https://stealthdeck.app/terms/). Please read them before you install it.
 
 ## Help

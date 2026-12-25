@@ -6,10 +6,10 @@ website: https://stealthdeck.app/nl/
 title: Gesproken waarschuwingen
 order: 2
 summary: StealthDeck zegt het hardop als er een raket komt, de grond dichtbij is of de brandstof opraakt. Kies hoe het klinkt.
-translated-from: cacad17f651aee0b62b58fd8c8f82914ec65ddd8
+translated-from: 9297cd14ac5eeda102ec75b5351bb1a39d077817
 ---
 
-StealthDeck kan je hardop waarschuwen, zodat je je ogen op het gevecht kunt houden. Het gebruikt de stemmen die al op je computer, telefoon of tablet staan en heeft geen internet nodig.
+StealthDeck kan je hardop waarschuwen, zodat je je ogen op het gevecht kunt houden. De stemmen zitten er al in: je hoeft niets te installeren en het heeft geen internet nodig.
 
 Gesproken waarschuwingen staan eerst uit. Ze praten alleen: ze drukken nooit iets in het spel in.
 
@@ -43,16 +43,18 @@ Kies een stijl onder **Hoe het praat**. Je hoort hem meteen.
 
 | Stijl | Hoe het klinkt |
 |---|---|
+| **Straaljager** | Een kalme vrouw over de cockpitradio, na een korte toon, in het Nederlands. ‘Hoogte, hoogte’, ‘Raket, raket’. |
 | **F/A-18-stijl** | Een kalme vrouw over de cockpitradio, na een korte toon. ‘Altitude, altitude’ (hoogte), ‘Bingo, bingo’ (brandstof). |
 | **F-16-stijl** | Een luide man zegt ‘Warning’ (waarschuwing), een zachtere vrouw zegt ‘Caution’ (let op), over de cockpitradio. |
 | **Boordcomputer** | Kalme, beleefde zinnen na een zacht belletje. |
 | **Copiloot** | Een bemanningslid dat praat als een vriend. |
 | **Minimaal** | Een of twee woorden, één keer, zacht. |
 
-De F/A-18-stijl en de F-16-stijl praten altijd Engels, net als echte cockpits. De andere drie praten de taal die je voor StealthDeck hebt gekozen. Geen ervan is een opname of kopie van de stem van een echt persoon: het zijn de stemmen van je eigen apparaat.
+De F/A-18-stijl en de F-16-stijl praten altijd Engels, net als echte cockpits. De andere praten de taal die je voor StealthDeck hebt gekozen.
 
-- **Stem**: **Beste keuze** zoekt er een uit die bij de stijl past. Kies een andere uit de lijst als je die mooier vindt. De F-16-stijl heeft er twee: een voor waarschuwingen en een voor lichte waarschuwingen.
-- **Volume**: hoe hard het klinkt naast het spel.
+Alle stemmen zijn AI-stemmen, speciaal voor StealthDeck gemaakt. Geen ervan is van een echt persoon of een kopie daarvan, en geen ervan is een opname uit een echte cockpit. Ze klinken op elk apparaat hetzelfde.
+
+Met **Volume** kies je hoe hard de stem klinkt naast het spel.
 
 ## Waarvoor StealthDeck waarschuwt
 
@@ -77,20 +79,9 @@ De lijst staat op volgorde: als er twee waarschuwingen tegelijk zijn, gaat de bo
 
 StealthDeck waarschuwt alleen voor wat het spel vertelt. Wat je schip niet heeft, of wat je zelf hebt uitgezet, zoals de generatoren, blijft stil.
 
-## Een stem toevoegen
-
-Als je apparaat geen stem voor je taal heeft, zegt StealthDeck dat en gebruikt het een Engelse tot je er een toevoegt. Je kunt ook een stem toevoegen die beter klinkt. Nieuwe stemmen verschijnen vanzelf in StealthDeck.
-
-- **Windows**: open in StealthDeck **Instellingen › Gesproken waarschuwingen**, zet **Waarschuwingen uitspreken** aan en klik op **Stemmen toevoegen**. Kies op de pagina die opengaat weer **Stemmen toevoegen**, kies je taal en klik op **Toevoegen**.
-- **Mac**: open in StealthDeck **Instellingen › Gesproken waarschuwingen**, zet **Waarschuwingen uitspreken** aan en klik op **Stemmen toevoegen**. Je Mac opent **Lezen en spreken** (**Gesproken materiaal** vóór macOS 26). Klik op de ⓘ naast **Systeemstem** en download de stemmen die je mooi vindt. In macOS 14 of ouder open je daar de lijst en kies je voor het beheren van stemmen. Die met ‘verbeterd’ of ‘premium’ erachter klinken het best.
-- **Linux**: installeer het programma `espeak-ng` met de softwarebeheerder van je systeem. Het klinkt als een robot en kan geen Japans lezen, dus Japanse spelers horen daar Engels.
-- **iPhone en iPad**: open de app **Instellingen**, ga naar **Toegankelijkheid › Lezen en spreken › Stemmen**, kies je taal en download een stem. Vóór iOS 26 heet **Lezen en spreken** nog **Gesproken materiaal**.
-- **Android**: open in StealthDeck **Instellingen**, zet **Waarschuwingen uitspreken** aan en tik op **Stemmen toevoegen**. Zie je die knop niet, tik dan eerst op de stem die nu wordt gebruikt, onder de stijlen: de knop staat aan het einde van de lijst die opengaat. Installeer daarna de stemgegevens voor je taal. Stemmen die internet nodig hebben, staan niet in de lijst van StealthDeck.
-
 ## Hoor je niets?
 
 1. Klik op **Testen**. Hoor je dat wel, dan werken de gesproken waarschuwingen: ze praten als het spel een gevaar meldt.
 2. Zo niet, kijk dan bij **Volume** in StealthDeck en naar het volume van je apparaat zelf.
 3. Open in Windows **Instellingen › Systeem › Geluid › Volumemixer** en controleer of StealthDeck niet gedempt is en via je headset speelt.
-4. Kies een andere stem uit de lijst.
-5. Controleer op een telefoon of tablet of StealthDeck op de computer bijgewerkt is. De app zegt het als dat niet zo is.
+4. Controleer op een telefoon of tablet of StealthDeck op de computer bijgewerkt is. De app zegt het als dat niet zo is.

@@ -6,7 +6,7 @@ website: https://stealthdeck.app/es/
 title: La pantalla de viaje
 order: 10
 summary: En un viaje cuántico, mira desde el otro lado de la habitación cuánto falta y, en letras grandes, dónde has llegado.
-translated-from: 33308c8360f97ea12278ccfa65bd4d3d257e69cb
+translated-from: 4c58444c59cf03cfd1b1b4756ea8f3702c45f6df
 ---
 
 Un viaje cuántico puede durar un rato. La pantalla de viaje muestra cuánto falta, en letras tan grandes que se leen desde el otro lado de la habitación. Cuando llegas, dice dónde: «Has llegado» y el lugar, o tus propias palabras.
@@ -48,11 +48,11 @@ Para moverla más tarde, haz clic en **Colocar la ventana**.
 
 ## Tus propias palabras
 
-En **Qué dice cuando llegas**, escribe lo que quieras, hasta 60 letras. `{place}` se convierte en el nombre del lugar: «Bienvenido a {place}» pasa a ser «Bienvenido a» y donde estás. **Añadir el lugar** lo pone por ti. Debajo del campo ves cómo quedará. Deja el campo vacío para usar las palabras de StealthDeck.
+En **Qué muestra cuando llegas**, escribe lo que quieras, hasta 60 letras. `{place}` se convierte en el nombre del lugar: «Bienvenido a {place}» pasa a ser «Bienvenido a» y donde estás. **Añadir el lugar** lo pone por ti. Debajo del campo ves cómo quedará. Deja el campo vacío para usar las palabras de StealthDeck.
 
 **Cuánto tiempo se queda**: 15 segundos, 30 segundos o hasta que la cierres. Mientras los clics atraviesan la ventana en tu ordenador, no puedes cerrarla: entonces se cierra por sí sola, como mucho después de 30 segundos.
 
-**Decirlo también en voz alta** dice tus palabras cuando llegas, con la voz de tus avisos por voz. Funciona también con los avisos por voz desactivados. Si ninguna voz habla tu idioma, StealthDeck dice sus propias palabras en un idioma que la voz sí habla. Mira [Avisos por voz](voice-warnings.md).
+**Decir «Has llegado» en voz alta** hace justo eso cuando llegas, con la voz del ordenador de a bordo y en español. Funciona también con los avisos por voz desactivados. Tus propias palabras se muestran, pero no se dicen: la voz está grabada y no las conoce. Mira [Avisos por voz](voice-warnings.md).
 
 ## ¿No se abre?
 

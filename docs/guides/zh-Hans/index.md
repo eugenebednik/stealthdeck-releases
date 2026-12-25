@@ -9,7 +9,7 @@ website: https://stealthdeck.app/zh-Hans/
 
 # StealthDeck 指南
 
-一步一步教你把 StealthDeck 打造成自己的风格。这些指南适用于 StealthDeck 0.1.0。程序里的“**帮助**”中也有同样的指南。
+一步一步教你把 StealthDeck 打造成自己的风格。这些指南适用于 StealthDeck 0.1.2。程序里的“**帮助**”中也有同样的指南。
 
 - **[设置游戏](set-up-the-game.md)**: 开启 StealthDeck 需要的游戏设置，无论它在游戏电脑上还是在另一台电脑上运行。
 - **[电脑上的控制台](the-deck.md)**: 在电脑上的 StealthDeck 里查看和操控飞船的三种方式。该用哪一种，怎样换回来。不需要手机。

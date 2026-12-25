@@ -80,6 +80,14 @@ Click the **arrow** in an MFD's strip to move the MFD into a window of its own.
 Put that window anywhere: on another monitor, or beside the game. StealthDeck keeps it where you
 left it, and opens it there again next time.
 
+To put the MFD back where it came from, click **Put it back** at the top of its window. You can also
+drag the window back:
+
+- It came from the Deck on your computer: drag it over the empty place it left there.
+- It came from a second screen, such as the XENEON EDGE: drag it anywhere onto that screen.
+
+The place lights up. Let go, and the MFD is back. On Linux, only the button does it.
+
 Click **MFD windows and USB frames**, at the bottom of the Deck. **MFDs in windows of their own** lists
 each one:
 
@@ -90,7 +98,7 @@ each one:
     the key. Then it happens. On a touchscreen, just tap.
   - **Display only**: clicks go through it, to the game behind. To move the window again,
     switch back to **Buttons work**.
-- **Bring it back** puts the MFD back on the Deck. Closing its window does the same.
+- **Bring it back** puts the MFD back where it came from. Closing its window does the same.
 
 The game shows windows over itself only when it runs **Borderless** or **Windowed** (in its
 Graphics settings). In **Fullscreen**, the game covers every window. On a Mac, such a window

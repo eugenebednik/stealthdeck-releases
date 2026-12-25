@@ -58,7 +58,7 @@ To move it later, click **Place the window**.
 
 ## Your own words
 
-Under **What it says when you arrive**, type what you like, up to 60 letters. `{place}` turns into
+Under **What it shows when you arrive**, type what you like, up to 60 letters. `{place}` turns into
 the name of the place: "Welcome to {place}" becomes "Welcome to" and where you are. **Add the
 place** puts it in for you. Below the field you see how it will look. Leave the field empty for
 StealthDeck's own words.
@@ -67,9 +67,9 @@ StealthDeck's own words.
 the window on your computer, you can't close it: it then closes by itself after 30 seconds at the
 latest.
 
-**Say it out loud too** speaks your words when you arrive, with the voice of your voice warnings.
-It works with voice warnings switched off too. When no voice speaks your language, StealthDeck says
-its own words in a language the voice does speak. See [Voice warnings](voice-warnings.md).
+**Say “You have arrived” out loud** does just that when you arrive, in your language, with the voice
+of the ship's computer. It works with voice warnings switched off too. Your own words are shown, not
+spoken: the voice is a recording and does not know them. See [Voice warnings](voice-warnings.md).
 
 ## It does not open?
 

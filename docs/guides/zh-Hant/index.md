@@ -9,7 +9,7 @@ website: https://stealthdeck.app/zh-Hant/
 
 # StealthDeck 指南
 
-一步一步教你打造專屬的 StealthDeck。這些指南適用於 StealthDeck 0.1.0。程式裡的「**說明**」中也有同樣的指南。
+一步一步教你打造專屬的 StealthDeck。這些指南適用於 StealthDeck 0.1.2。程式裡的「**說明**」中也有同樣的指南。
 
 - **[設定遊戲](set-up-the-game.md)**: 開啟 StealthDeck 需要的遊戲設定，無論它在遊戲電腦上還是在另一台電腦上執行。
 - **[電腦上的控制台](the-deck.md)**: 在電腦上的 StealthDeck 裡查看和操控飛船的三種方式。該用哪一種，怎樣換回來。不需要手機。

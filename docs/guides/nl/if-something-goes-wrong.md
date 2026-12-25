@@ -6,7 +6,7 @@ website: https://stealthdeck.app/nl/
 title: Als er iets misgaat
 order: 3
 summary: Wat je kunt doen als StealthDeck geen waarden toont, als een knop niets doet of als een melding zegt dat er iets mis is.
-translated-from: 88db5adc7579f0cf9c174446e04a5c77d26b4a9b
+translated-from: 53f4bf16e4f068b8dc0b1fc29f002d5072d02edd
 ---
 
 Zoek hieronder wat je ziet en wat je kunt doen. De meest voorkomende problemen staan bovenaan.
@@ -15,7 +15,7 @@ Zoek hieronder wat je ziet en wat je kunt doen. De meest voorkomende problemen s
 
 - **Een balk bovenaan zegt dat er iets mis is.** Hij noemt het ene ding dat je moet doen en verdwijnt vanzelf zodra dat werkt. Je telefoons en tablets tonen dezelfde balk. Lees [Het spel instellen](set-up-the-game.md).
 - **Er staat ‘Verbonden’, maar er verschijnen geen waarden.** Ga de spelwereld in en neem plaats in je schip: dan verschijnen je waarden. In het menu van het spel en op de laadschermen valt er nog niets te zien.
-- **Het werkte tot het spel werd bijgewerkt.** Misschien kan deze versie van StealthDeck de nieuwe versie van het spel niet lezen. Zoek naar een nieuwe versie van StealthDeck. Is die er nog niet, kijk dan over een paar dagen opnieuw.
+- **Het werkte tot het spel werd bijgewerkt.** Misschien kan deze versie van StealthDeck de nieuwe versie van het spel niet lezen. Zoek naar een nieuwe versie van StealthDeck: klik onder **Instellingen** op **Zoeken naar updates**. Is die er nog niet, kijk dan over een paar dagen opnieuw.
 - **Mijn eigen tegels zijn er niet.** Ze staan bij **Op maat**. Kies dat boven aan het Deck, of in de app op je telefoon of tablet.
 
 ## Een knop doet niets
@@ -140,7 +140,7 @@ Dit deel is voor een telefoon of tablet die aan StealthDeck op je computer is ge
 ## Gesproken waarschuwingen
 
 - **Ik hoor niets.** Lees ‘Hoor je niets?’ in [Gesproken waarschuwingen](voice-warnings.md).
-- **Ik hoor de verkeerde taal.** Je apparaat heeft nog geen stem voor jouw taal. Lees ‘Een stem toevoegen’ in [Gesproken waarschuwingen](voice-warnings.md). De F/A-18-stijl en de F-16-stijl praten altijd Engels.
+- **Ik hoor de verkeerde taal.** De F/A-18-stijl en de F-16-stijl praten altijd Engels: kies een andere onder **Hoe het praat**. De rest praat de taal die je voor StealthDeck hebt gekozen.
 - **Ik hoor elke waarschuwing twee keer.** Je computer en een telefoon praten allebei. Zet het op een van de twee uit, onder **Instellingen › Gesproken waarschuwingen** op dat apparaat.
 
 ## Het probleembestand

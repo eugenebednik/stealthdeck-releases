@@ -6,7 +6,7 @@ website: https://stealthdeck.app/fr/
 title: L'écran de voyage
 order: 10
 summary: Pendant un voyage quantique, voyez de l'autre bout de la pièce combien de temps il reste et, en grandes lettres, où vous êtes arrivé.
-translated-from: 33308c8360f97ea12278ccfa65bd4d3d257e69cb
+translated-from: 4c58444c59cf03cfd1b1b4756ea8f3702c45f6df
 ---
 
 Un voyage quantique peut durer. L'écran de voyage montre combien de temps il reste, en lettres assez grandes pour être lues de l'autre bout de la pièce. À l'arrivée, il dit où vous êtes : « Arrivée » et le lieu, ou vos propres mots.
@@ -52,7 +52,7 @@ Sous **Ce qui s'affiche à l'arrivée**, écrivez ce que vous voulez, jusqu'à 6
 
 **Combien de temps cela reste** : 15 secondes, 30 secondes, ou jusqu'à ce que vous fermiez. Tant que les clics traversent la fenêtre sur votre ordinateur, vous ne pouvez pas la fermer : elle se ferme alors toute seule, au plus tard après 30 secondes.
 
-**Le dire aussi à voix haute** prononce vos mots à l'arrivée, avec la voix de vos alertes vocales. Cela marche même si les alertes vocales sont désactivées. Si aucune voix ne parle votre langue, StealthDeck dit ses propres mots dans une langue que la voix parle. Voir [Alertes vocales](voice-warnings.md).
+**Dire « Vous êtes arrivé à destination » à voix haute** fait exactement cela à l'arrivée, avec la voix de l'ordinateur de bord et en français. Cela marche même si les alertes vocales sont désactivées. Vos propres mots s'affichent mais ne sont pas prononcés : la voix est enregistrée et ne les connaît pas. Voir [Alertes vocales](voice-warnings.md).
 
 ## Il ne s'ouvre pas ?
 

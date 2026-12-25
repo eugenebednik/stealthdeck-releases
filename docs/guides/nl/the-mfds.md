@@ -6,7 +6,7 @@ website: https://stealthdeck.app/nl/
 title: De MFD’s
 order: 3
 summary: Wat de vierkante schermen van een straaljager tonen, hoe je ze indeelt, er een in een eigen venster zet of ze met een USB-frame bedient.
-translated-from: f345a611a29d9759d9bec8d257bd60bc4586b1c5
+translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
 ---
 
 MFD’s zijn de vierkante schermen met knoppen eromheen die je kent uit straaljagers. Kies **MFD’s** boven aan het Deck om ze te zien, op je computer, telefoon of tablet. Terug ga je met **Glaspaneel** of **Op maat**. MFD’s kunnen ook over die twee liggen: zie [Het Glaspaneel wijzigen](change-the-glass-panel.md).
@@ -59,13 +59,20 @@ De MFD’s staan altijd netjes uitgelijnd en geen ervan bedekt een andere. Een M
 
 Klik op de **pijl** in de balk van een MFD om hem in een eigen venster te zetten. Zet dat venster waar je wilt: op een andere monitor, of naast het spel. StealthDeck laat het staan waar je het neerzet en opent het daar de volgende keer weer.
 
+Klik boven in het venster op **Terug naar zijn plek** om de MFD terug te zetten waar hij vandaan kwam. Je kunt het venster ook terugslepen:
+
+- Hij kwam van het Deck op je computer: sleep het venster over de lege plek die hij daar achterliet.
+- Hij kwam van een tweede scherm, zoals de XENEON EDGE: sleep het venster ergens op dat scherm.
+
+De plek licht op. Laat los, en de MFD staat er weer. Op Linux werkt alleen de knop.
+
 Klik onder aan het Deck op **Vensters en USB-frames**. Ze staan allemaal bij **MFD’s in eigen vensters**:
 
 - **Altijd bovenop** houdt het venster boven andere vensters, ook boven het spel. Dit staat in het begin aan.
 - Staat **Altijd bovenop** aan, kies dan wat een klik erop doet:
   - **Knoppen werken, het spel houdt de focus**: de knoppen werken terwijl je speelt. Het spel houdt het toetsenbord en de muis. Met de muis: houd de speltoets voor de muisaanwijzer ingedrukt, klik op een knop en laat de toets los. Dan gebeurt het. Op een touchscreen tik je gewoon.
   - **Alleen tonen**: klikken gaan erdoorheen naar het spel erachter. Wil je het venster weer verplaatsen, zet het dan terug op **Knoppen werken**.
-- **Terughalen** zet de MFD terug op het Deck. Het venster sluiten doet hetzelfde.
+- **Terughalen** zet de MFD terug waar hij vandaan kwam. Het venster sluiten doet hetzelfde.
 
 Het spel laat alleen vensters boven zich toe als het in de modus **Borderless** (randloos) of **Windowed** (in een venster) draait, in de grafische instellingen. In **Fullscreen** (volledig scherm) bedekt het spel elk venster. Op een Mac blijft zo'n venster boven je andere programma's, op elk bureaublad en ook boven programma's op volledig scherm, en een klik op de knoppen pakt nooit het toetsenbord af van het programma waarin je zit.
 

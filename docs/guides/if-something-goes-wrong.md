@@ -19,8 +19,8 @@ Find what you see below, and what to do about it. The most common problems come 
   your ship: your readings show then. In the game's menu and on its loading screens there is
   nothing to show yet.
 - **It worked until the game was updated.** This version of StealthDeck may not be able to read the
-  new version of the game. Look for a new version of StealthDeck. If there is none yet, look again
-  in a few days.
+  new version of the game. Look for a new version of StealthDeck: in **Settings**, click **Check for
+  updates**. If there is none yet, look again in a few days.
 - **My own tiles are not there.** They are under **Custom**. Choose it at the top of the Deck, or of
   the app on your phone or tablet.
 
@@ -200,9 +200,8 @@ straight to the game, see [Connect your phone straight to the game](connect-with
 ## Voice warnings
 
 - **I hear nothing.** See "You hear nothing?" in [Voice warnings](voice-warnings.md).
-- **It speaks the wrong language.** Your device has no voice for your language yet. See "Add a
-  voice" in [Voice warnings](voice-warnings.md). The F/A-18 and F-16 styles always speak
-  English.
+- **It speaks the wrong language.** The F/A-18 and F-16 styles always speak English: pick another one
+  under **How it talks**. The others speak the language you chose for StealthDeck.
 - **I hear every warning twice.** Your computer and a phone both speak. Switch one off, under
   **Settings › Voice warnings** on that device.
 

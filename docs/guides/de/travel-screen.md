@@ -6,7 +6,7 @@ website: https://stealthdeck.app/de/
 title: Der Reisebildschirm
 order: 10
 summary: Sieh bei einer Quantenreise quer durchs Zimmer, wie lange sie noch dauert, und in großen Buchstaben, wo du angekommen bist.
-translated-from: 33308c8360f97ea12278ccfa65bd4d3d257e69cb
+translated-from: 4c58444c59cf03cfd1b1b4756ea8f3702c45f6df
 ---
 
 Eine Quantenreise kann dauern. Der Reisebildschirm zeigt, wie lange noch, so groß, dass du es quer durchs Zimmer lesen kannst. Wenn du ankommst, steht da, wo: „Angekommen“ und der Ort, oder deine eigenen Worte.
@@ -52,7 +52,7 @@ Schreib unter **Was bei der Ankunft dasteht**, was du willst, bis zu 60 Zeichen.
 
 **Wie lange das stehen bleibt**: 15 Sekunden, 30 Sekunden oder bis du es schließt. Solange auf deinem Computer Klicks durch das Fenster gehen, kannst du es nicht schließen: Dann schließt es sich spätestens nach 30 Sekunden von selbst.
 
-**Auch laut ansagen** spricht deine Worte bei der Ankunft, mit der Stimme deiner Sprachwarnungen. Das geht auch, wenn die Sprachwarnungen ausgeschaltet sind. Spricht keine Stimme deine Sprache, sagt StealthDeck seine eigenen Worte in einer Sprache, die die Stimme spricht. Siehe [Sprachwarnungen](voice-warnings.md).
+**„Du bist angekommen“ laut ansagen** tut genau das, wenn du ankommst, mit der Stimme des Bordcomputers und auf Deutsch. Das geht auch, wenn die Sprachwarnungen ausgeschaltet sind. Deine eigenen Worte stehen nur da: Die Stimme ist aufgenommen und kennt sie nicht. Siehe [Sprachwarnungen](voice-warnings.md).
 
 ## Er öffnet sich nicht?
 

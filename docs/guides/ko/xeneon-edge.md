@@ -6,7 +6,7 @@ website: https://stealthdeck.app/ko/
 title: Corsair XENEON EDGE에 StealthDeck 띄우기
 order: 2
 summary: 터치스크린 연결부터 그 위에서 함선 버튼을 누르기까지, 짧은 다섯 단계.
-translated-from: 0433286683ced4ccdd284c5c1dd73d9be84ed6ca
+translated-from: beb6b3a0dca1c801255f79dd89057a1ea66bbffc
 ---
 
 Corsair XENEON EDGE는 모니터 아래에 두는 길고 낮은 터치스크린입니다. StealthDeck이 함선의 값과 버튼으로 화면을 가득 채웁니다. 비행하면서 터치해도 키보드와 마우스는 게임이 그대로 씁니다.
@@ -61,6 +61,7 @@ iCUE가 XENEON EDGE에 위젯을 띄우고 있으면 **Ctrl**, **Shift**, **D**�
 - **자리에 표시할 것 바꾸기**: 유리 패널에서 **변경**을 터치한 다음 그 자리를 터치하세요.
 - **계기판 위에 MFD 겹치기**: **여기에 MFD 표시**를 터치하세요. 두 가지 모두 [유리 패널 바꾸기](change-the-glass-panel.md)에 자세히 나옵니다.
 - **보이는 MFD 수 바꾸기**: MFD에서 **MFD 추가**를 터치하거나, 필요 없는 MFD 위의 **×** 를 터치하세요.
+- **MFD를 다른 화면으로 꺼내기**: MFD에서 그 MFD 위의 **화살표**를 터치하고, 창을 다른 화면으로 끌어가세요. 그 창 위쪽의 **제자리로 되돌리기**를 클릭하면 여기로 돌아옵니다.
 - **내 타일 옮기기, 추가하기, 빼기**: “커스텀”에서 위쪽의 **정리**를 터치하세요. 그런 다음 타일 위쪽의 점선 막대를 잡고 끄세요.
 - **StealthDeck 내리기**: **메뉴**를 터치한 다음 **이 화면 닫기**를 터치하세요. PC에서 스위치를 다시 켜면 전과 같은 모습으로 돌아옵니다.
 

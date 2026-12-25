@@ -6,7 +6,7 @@ website: https://stealthdeck.app/fr/
 title: En cas de problème
 order: 3
 summary: Que faire quand StealthDeck n'affiche pas de valeurs, quand un bouton ne fait rien ou quand un message dit que quelque chose ne va pas.
-translated-from: 88db5adc7579f0cf9c174446e04a5c77d26b4a9b
+translated-from: 53f4bf16e4f068b8dc0b1fc29f002d5072d02edd
 ---
 
 Cherchez ci-dessous ce que vous voyez et ce qu'il faut faire. Les problèmes les plus fréquents viennent en premier.
@@ -15,7 +15,7 @@ Cherchez ci-dessous ce que vous voyez et ce qu'il faut faire. Les problèmes les
 
 - **Une barre en haut dit que quelque chose ne va pas.** Elle indique la seule chose à faire et disparaît toute seule dès que cela marche. Vos téléphones et tablettes affichent la même barre. Lisez [Préparer le jeu](set-up-the-game.md).
 - **Il est écrit « Connecté », mais aucune valeur ne s'affiche.** Entrez dans le monde du jeu et prenez place dans votre vaisseau : vos valeurs s'affichent alors. Dans le menu du jeu et sur ses écrans de chargement, il n'y a encore rien à afficher.
-- **Cela marchait jusqu'à la mise à jour du jeu.** Cette version de StealthDeck ne peut peut-être pas lire la nouvelle version du jeu. Cherchez une nouvelle version de StealthDeck. S'il n'y en a pas encore, regardez à nouveau dans quelques jours.
+- **Cela marchait jusqu'à la mise à jour du jeu.** Cette version de StealthDeck ne peut peut-être pas lire la nouvelle version du jeu. Cherchez une nouvelle version de StealthDeck : dans **Paramètres**, cliquez sur **Rechercher des mises à jour**. S'il n'y en a pas encore, regardez à nouveau dans quelques jours.
 - **Mes propres tuiles ne sont pas là.** Elles sont sous **Sur mesure**. Choisissez-le en haut du tableau de bord, ou de l'application sur votre téléphone ou votre tablette.
 
 ## Un bouton ne fait rien
@@ -140,7 +140,7 @@ Cette partie concerne un téléphone ou une tablette associé à StealthDeck sur
 ## Alertes vocales
 
 - **Je n'entends rien.** Voyez « Vous n'entendez rien ? » dans [Alertes vocales](voice-warnings.md).
-- **La voix parle une autre langue.** Votre appareil n'a pas encore de voix pour votre langue. Voyez « Ajouter une voix » dans [Alertes vocales](voice-warnings.md). Les styles F/A-18 et F-16 parlent toujours anglais.
+- **La voix parle une autre langue.** Les styles F/A-18 et F-16 parlent toujours anglais : choisissez-en un autre sous **Façon de parler**. Les autres parlent la langue que vous avez choisie pour StealthDeck.
 - **J'entends chaque alerte deux fois.** Votre ordinateur et un téléphone parlent tous les deux. Désactivez les alertes sur l'un d'eux, sous **Paramètres › Alertes vocales** de cet appareil.
 
 ## Le fichier des problèmes

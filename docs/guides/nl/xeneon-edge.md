@@ -6,7 +6,7 @@ website: https://stealthdeck.app/nl/
 title: StealthDeck op een Corsair XENEON EDGE
 order: 2
 summary: Vijf korte stappen, van het aansluiten van het touchscreen tot de knoppen van je schip erop indrukken.
-translated-from: 0433286683ced4ccdd284c5c1dd73d9be84ed6ca
+translated-from: beb6b3a0dca1c801255f79dd89057a1ea66bbffc
 ---
 
 De Corsair XENEON EDGE is een lang, laag touchscreen voor onder je monitor. StealthDeck vult hem met de waarden en knoppen van je schip. Je raakt hem aan terwijl je vliegt, en het spel houdt je toetsenbord en muis.
@@ -62,6 +62,7 @@ De knoppen hiervoor vind je op dezelfde plek als **Zet knoppen aan**.
 - **Wijzigen wat een plek toont**: raak op het Glaspaneel **Wijzigen** aan, en dan de plek.
 - **Een MFD over je Deck leggen**: raak **MFD’s hier tonen** aan. [Het Glaspaneel wijzigen](change-the-glass-panel.md) vertelt meer over allebei.
 - **Meer of minder MFD’s tonen**: raak bij MFD’s **MFD toevoegen** aan, of de **×** boven de MFD die je niet nodig hebt.
+- **Een MFD eraf halen**: raak bij MFD’s de **pijl** boven de MFD aan en sleep zijn venster naar een ander scherm. **Terug naar zijn plek** boven in dat venster brengt hem hier terug.
 - **Je eigen tegels verplaatsen, toevoegen of weghalen**: raak bij ‘Op maat’ bovenaan **Indelen** aan. Sleep dan een tegel aan de gestippelde balk bovenaan.
 - **StealthDeck eraf halen**: raak **Menu** aan en dan **Dit scherm sluiten**. Zet de schakelaar op je pc weer aan, en alles is zoals het was.
 

@@ -6,7 +6,7 @@ website: https://stealthdeck.app/de/
 title: Wenn etwas nicht klappt
 order: 3
 summary: Was du tun kannst, wenn StealthDeck keine Werte zeigt, ein Button nichts tut oder eine Meldung sagt, dass etwas nicht stimmt.
-translated-from: 88db5adc7579f0cf9c174446e04a5c77d26b4a9b
+translated-from: 53f4bf16e4f068b8dc0b1fc29f002d5072d02edd
 ---
 
 Such unten, was du siehst, und lies, was hilft. Die häufigsten Probleme stehen oben.
@@ -15,7 +15,7 @@ Such unten, was du siehst, und lies, was hilft. Die häufigsten Probleme stehen 
 
 - **Eine Leiste oben sagt, dass etwas nicht stimmt.** Sie nennt den einen Schritt, der hilft, und verschwindet von selbst, sobald es klappt. Deine Handys und Tablets zeigen dieselbe Leiste. Lies [Das Spiel einrichten](set-up-the-game.md).
 - **Da steht „Verbunden“, aber es erscheinen keine Werte.** Lade in die Spielwelt und setz dich in dein Schiff: Dann erscheinen deine Werte. Im Menü des Spiels und auf seinen Ladebildschirmen gibt es noch nichts zu sehen.
-- **Bis zum letzten Update des Spiels hat es geklappt.** Vielleicht kann diese Version von StealthDeck die neue Version des Spiels nicht lesen. Such nach einer neuen Version von StealthDeck. Gibt es noch keine, sieh in ein paar Tagen wieder nach.
+- **Bis zum letzten Update des Spiels hat es geklappt.** Vielleicht kann diese Version von StealthDeck die neue Version des Spiels nicht lesen. Such nach einer neuen Version von StealthDeck: Klick unter **Einstellungen** auf **Nach Updates suchen**. Gibt es noch keine, sieh in ein paar Tagen wieder nach.
 - **Meine eigenen Kacheln sind nicht da.** Sie sind unter **Individuell**. Wähle es oben im Deck oder in der App auf deinem Handy oder Tablet.
 
 ## Ein Button tut nichts
@@ -140,7 +140,7 @@ Dieser Teil ist für ein Handy oder Tablet, das mit StealthDeck auf deinem Compu
 ## Sprachwarnungen
 
 - **Ich höre nichts.** Lies „Du hörst nichts?“ in [Sprachwarnungen](voice-warnings.md).
-- **Es spricht die falsche Sprache.** Dein Gerät hat noch keine Stimme für deine Sprache. Lies „Eine Stimme hinzufügen“ in [Sprachwarnungen](voice-warnings.md). Der F/A-18-Stil und der F-16-Stil sprechen immer Englisch.
+- **Es spricht die falsche Sprache.** Der F/A-18-Stil und der F-16-Stil sprechen immer Englisch: Wähle unter **Sprechweise** einen anderen. Die übrigen sprechen die Sprache, die du für StealthDeck gewählt hast.
 - **Ich höre jede Warnung doppelt.** Dein Computer und ein Handy sprechen beide. Schalte eins davon aus, auf dem Gerät selbst unter **Einstellungen › Sprachwarnungen**.
 
 ## Die Problemdatei

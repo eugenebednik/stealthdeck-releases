@@ -8,8 +8,8 @@ order: 2
 summary: StealthDeck says it out loud when a missile comes, the ground is close or fuel runs low. Choose how it sounds.
 ---
 
-StealthDeck can warn you out loud, so you can keep your eyes on the fight. It uses the voices
-already installed on your computer, phone or tablet, and needs no internet.
+StealthDeck can warn you out loud, so you can keep your eyes on the fight. Its voices
+come with StealthDeck: there is nothing to install, and it needs no internet.
 
 Voice warnings start switched off. They only speak: they never press anything in the game.
 
@@ -47,19 +47,20 @@ Pick a style under **How it talks**. You hear it at once.
 
 | Style | How it sounds |
 |---|---|
+| **Fighter jet** | A calm woman over a cockpit radio, after a short tone, in your language. With StealthDeck in English, the next two are the fighter jets, and this one is not in the list. |
 | **F/A-18 style** | A calm woman over a cockpit radio, after a short tone. "Altitude, altitude", "Bingo, bingo". |
 | **F-16 style** | A loud man says "Warning", a softer woman says "Caution", over a cockpit radio. |
 | **Ship computer** | Calm, polite sentences after a soft chime. |
 | **Copilot** | A crewmate who talks like a friend. |
 | **Minimal** | One or two words, once, quietly. |
 
-The F/A-18 and F-16 styles always speak English, as real cockpits do. The other three speak
-the language you chose for StealthDeck. None of them is a recording or a copy of a real person's
-voice: they are your device's own voices.
+The F/A-18 and F-16 styles always speak English, as real cockpits do. The others speak the
+language you chose for StealthDeck.
 
-- **Voice**: **Best match** picks one that fits the style. Choose another from the list if you
-  like it better. The F-16 style has two: one for warnings, one for cautions.
-- **Volume**: how loud it is, next to the game.
+All the voices are AI voices, made just for StealthDeck. None of them is a real person or a copy of
+one, and none is a recording from a real cockpit. They sound the same on every device.
+
+**Volume** sets how loud the voice is, next to the game.
 
 ## What it warns about
 
@@ -87,27 +88,6 @@ lasts, after a pause.
 StealthDeck warns only about what the game tells it. What your ship does not have, or what you
 switched off yourself, such as the power plants, stays quiet.
 
-## Add a voice
-
-If your device has no voice for your language, StealthDeck says so and uses an English one until
-you add it. You can also add one that sounds better. New voices show up in StealthDeck by themselves.
-
-- **Windows**: in StealthDeck, open **Settings › Voice warnings**, switch on **Speak warnings**, and
-  click **Add voices**. In the page that opens, choose **Add voices**, pick your language, and
-  click **Add**.
-- **Mac**: in StealthDeck, open **Settings › Voice warnings**, switch on **Speak warnings**, and click
-  **Add voices**. Your Mac opens **Read & Speak** (**Spoken Content** before macOS 26). Click the ⓘ
-  beside **System voice** and download the voices you like. On macOS 14 or earlier, open the list
-  there and choose **Manage Voices**. Voices marked Enhanced or Premium sound best.
-- **Linux**: install the program `espeak-ng` with your system's software manager. It sounds
-  like a robot, and it can't read Japanese, so Japanese players hear English there.
-- **iPhone and iPad**: open the **Settings** app, then **Accessibility › Read & Speak ›
-  Voices**, pick your language, and download a voice. Before iOS 26, **Read & Speak** is called
-  **Spoken Content**.
-- **Android**: in StealthDeck, open **Settings**, switch on **Speak warnings**, and tap **Add
-  voices**. If you do not see that button, tap the voice in use first, below the styles: the button
-  is at the end of the list that opens. Then install the voice data for your language. Voices that need the internet are left out of StealthDeck's list.
-
 ## You hear nothing?
 
 1. Click **Test**. If you hear it, voice warnings work: they speak when the game sends a
@@ -115,6 +95,5 @@ you add it. You can also add one that sounds better. New voices show up in Steal
 2. If not, look at **Volume** in StealthDeck, and at your device's own volume.
 3. On Windows, open **Settings › System › Sound › Volume mixer** and check that StealthDeck is
    not muted and plays to your headset.
-4. Pick another voice from the list.
-5. On a phone or tablet, check that StealthDeck on the computer is up to date. The app says so
+4. On a phone or tablet, check that StealthDeck on the computer is up to date. The app says so
    when it is not.

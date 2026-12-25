@@ -6,7 +6,7 @@ website: https://stealthdeck.app/de/
 title: Die MFDs
 order: 3
 summary: Was die quadratischen Bildschirme eines Kampfjets zeigen, wie du sie anordnest, einem ein eigenes Fenster gibst oder sie mit einem USB-Rahmen drückst.
-translated-from: f345a611a29d9759d9bec8d257bd60bc4586b1c5
+translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
 ---
 
 MFDs sind die quadratischen Bildschirme mit Tasten rundherum, die du aus Kampfjets kennst. Um sie zu sehen, wähle oben im Deck **MFDs**, auf dem Computer, Handy oder Tablet. Zurück geht es mit **Glaspanel** oder **Individuell**. MFDs können auch über diesen beiden liegen: siehe [Das Glaspanel ändern](change-the-glass-panel.md).
@@ -59,13 +59,20 @@ Die MFDs stehen immer sauber ausgerichtet, und keines verdeckt ein anderes. Ein 
 
 Klick in der Leiste eines MFDs auf den **Pfeil**, dann bekommt es ein eigenes Fenster. Stell das Fenster hin, wo du willst: auf einen anderen Monitor oder neben das Spiel. StealthDeck lässt es dort und öffnet es beim nächsten Mal wieder an dieser Stelle.
 
+Um das MFD wieder dahin zu setzen, wo es herkam, klick oben in seinem Fenster auf **Zurück an seinen Platz**. Du kannst das Fenster auch zurückziehen:
+
+- Es kam vom Deck auf deinem Computer: Zieh es über den leeren Platz, den es dort gelassen hat.
+- Es kam von einem zweiten Bildschirm, zum Beispiel dem XENEON EDGE: Zieh es irgendwo auf diesen Bildschirm.
+
+Der Platz leuchtet auf. Lass los, und das MFD ist wieder da. Unter Linux geht es nur mit dem Button.
+
 Klick unten im Deck auf **Fenster und USB-Rahmen**. **MFDs in eigenen Fenstern** zeigt jedes davon:
 
 - **Immer im Vordergrund** hält das Fenster über den anderen, auch über dem Spiel. Das ist am Anfang an.
 - Wenn **Immer im Vordergrund** an ist, wähle, was ein Klick darauf tut:
   - **Buttons wirken, das Spiel behält den Fokus**: Seine Buttons wirken, während du spielst. Das Spiel behält Tastatur und Maus. Mit der Maus: Halte die Taste des Spiels für den Mauszeiger, klicke auf einen Button, lass die Taste los. Dann passiert es. Auf einem Touchscreen tippst du einfach.
   - **Nur anzeigen**: Klicks gehen hindurch, zum Spiel dahinter. Um das Fenster wieder zu verschieben, stell zurück auf **Buttons wirken**.
-- **Zurückholen** setzt das MFD zurück ins Deck. Das Schließen seines Fensters tut dasselbe.
+- **Zurückholen** setzt das MFD wieder dahin, wo es herkam. Das Schließen seines Fensters tut dasselbe.
 
 Über dem Spiel erscheinen Fenster nur, wenn es **Borderless** (randlos) oder **Windowed** (im Fenster) läuft, in seinen Grafikeinstellungen. Bei **Fullscreen** (Vollbild) verdeckt das Spiel jedes Fenster. Auf einem Mac bleibt so ein Fenster über deinen anderen Programmen, auf jedem Schreibtisch und auch über Programmen im Vollbild, und ein Klick auf seine Buttons nimmt dem Programm, in dem du gerade bist, nie die Tastatur weg.
 

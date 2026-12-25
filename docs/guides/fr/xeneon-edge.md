@@ -6,7 +6,7 @@ website: https://stealthdeck.app/fr/
 title: StealthDeck sur un Corsair XENEON EDGE
 order: 2
 summary: Cinq étapes courtes, du branchement de l'écran tactile jusqu'aux boutons de votre vaisseau sous vos doigts.
-translated-from: 0433286683ced4ccdd284c5c1dd73d9be84ed6ca
+translated-from: beb6b3a0dca1c801255f79dd89057a1ea66bbffc
 ---
 
 Le Corsair XENEON EDGE est un écran tactile long et bas, à poser sous votre moniteur. StealthDeck le remplit avec les valeurs et les boutons de votre vaisseau. Vous le touchez en vol, et le jeu garde votre clavier et votre souris.
@@ -62,6 +62,7 @@ Les boutons pour cela sont au même endroit que **Activer les boutons**.
 - **Changer ce que montre un emplacement** : sur le Panneau de verre, touchez **Modifier**, puis l'emplacement.
 - **Poser un MFD par-dessus** : touchez **Afficher les MFD**. [Modifier le Panneau de verre](change-the-glass-panel.md) en dit plus sur les deux.
 - **Afficher plus ou moins de MFD** : dans MFD, touchez **Ajouter un MFD**, ou la **×** au-dessus de celui dont vous n'avez pas besoin.
+- **En sortir un MFD** : dans MFD, touchez la **flèche** au-dessus du MFD et faites glisser sa fenêtre sur un autre écran. **Remettre à sa place**, en haut de cette fenêtre, le ramène ici.
 - **Déplacer, ajouter ou retirer vos propres tuiles** : sous « Sur mesure », touchez **Organiser** en haut. Faites ensuite glisser une tuile par la barre pointillée à son sommet.
 - **Retirer StealthDeck** : touchez **Menu**, puis **Fermer cet écran**. Pour tout retrouver comme avant, réactivez l'interrupteur sur votre PC.
 

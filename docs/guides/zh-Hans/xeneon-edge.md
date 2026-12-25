@@ -6,7 +6,7 @@ website: https://stealthdeck.app/zh-Hans/
 title: 在 Corsair XENEON EDGE 上显示 StealthDeck
 order: 2
 summary: 短短五步，从接上触摸屏到在上面按下飞船的按钮。
-translated-from: 0433286683ced4ccdd284c5c1dd73d9be84ed6ca
+translated-from: beb6b3a0dca1c801255f79dd89057a1ea66bbffc
 ---
 
 Corsair XENEON EDGE 是一块又长又矮的触摸屏，放在显示器下方。StealthDeck 会用飞船的数值和按钮铺满它。你可以边飞边触摸，键盘和鼠标仍归游戏使用。
@@ -61,6 +61,7 @@ Corsair XENEON EDGE 是一块又长又矮的触摸屏，放在显示器下方。
 - **更改某个位置显示的内容**：在玻璃面板上触摸**更改**，然后触摸那个位置。
 - **在控制台上叠放 MFD**：触摸**在此显示 MFD**。这两项的更多说明都在[更改玻璃面板](change-the-glass-panel.md)里。
 - **显示更多或更少的 MFD**：在 MFD 中，触摸**添加 MFD**，或者触摸不需要的那个上方的 **×**。
+- **把 MFD 移到别的屏幕上**：在 MFD 中，触摸那个 MFD 上方的**箭头**，再把它的窗口拖到另一块屏幕上。那个窗口顶部的**放回原处**会把它放回这里。
 - **移动、添加或移除你自己的磁贴**：在“自定义”里，触摸上方的**整理**。然后抓住磁贴顶部的点状条拖动。
 - **撤下 StealthDeck**：触摸**菜单**，然后触摸**关闭此屏幕**。在电脑上再次打开开关，一切都会恢复原样。
 

@@ -6,7 +6,7 @@ website: https://stealthdeck.app/es/
 title: Los MFD
 order: 3
 summary: Qué muestran las pantallas cuadradas de un avión de combate, cómo organizarlas, dar a una su propia ventana o pulsarlas con un marco USB.
-translated-from: f345a611a29d9759d9bec8d257bd60bc4586b1c5
+translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
 ---
 
 Los MFD son las pantallas cuadradas con botones alrededor que conoces de los aviones de combate. Para verlos, elige **MFD** en la parte superior del panel, en tu ordenador, teléfono o tableta. Para volver, elige **Panel de vidrio** o **A medida**. También puedes poner MFD sobre esas dos vistas: consulta [Cambiar el Panel de vidrio](change-the-glass-panel.md).
@@ -59,13 +59,20 @@ Los MFD siempre quedan alineados y ninguno tapa a otro. Un MFD en su propia vent
 
 Haz clic en la **flecha** de la barra de un MFD para pasarlo a una ventana propia. Pon esa ventana donde quieras: en otro monitor o al lado del juego. StealthDeck la deja donde la pusiste y la próxima vez la vuelve a abrir ahí.
 
+Para que el MFD vuelva al sitio del que salió, haz clic en **Devolver a su sitio**, en la parte superior de su ventana. También puedes arrastrar la ventana de vuelta:
+
+- Salió del panel de tu ordenador: arrástrala sobre el hueco que dejó allí.
+- Salió de una segunda pantalla, como la XENEON EDGE: arrástrala a cualquier punto de esa pantalla.
+
+El sitio se ilumina. Suéltala y el MFD vuelve a estar ahí. En Linux solo funciona el botón.
+
 Haz clic en **Ventanas y marcos USB**, en la parte inferior del panel. **MFD en ventanas propias** los muestra todos:
 
 - **Siempre encima** mantiene la ventana por encima de las demás, también del juego. Al principio está activado.
 - Con **Siempre encima** activado, elige qué hace un clic en ella:
   - **Los botones funcionan, el juego no pierde el foco**: sus botones funcionan mientras juegas. El juego conserva el teclado y el ratón. Con el ratón: mantén pulsada la tecla del juego para el puntero del ratón, haz clic en un botón y suelta la tecla. Entonces ocurre. En una pantalla táctil, solo toca.
   - **Solo mostrar**: los clics la atraviesan y llegan al juego que está detrás. Para volver a mover la ventana, cambia otra vez a **Los botones funcionan**.
-- **Traerla de vuelta** devuelve el MFD al panel. Cerrar su ventana hace lo mismo.
+- **Traerla de vuelta** devuelve el MFD al sitio del que salió. Cerrar su ventana hace lo mismo.
 
 El juego solo deja ver ventanas por encima cuando va en modo **Borderless** (sin bordes) o **Windowed** (en ventana), en sus ajustes de gráficos. En **Fullscreen** (pantalla completa), el juego tapa todas las ventanas. En un Mac, una ventana así se queda encima de tus otros programas, en todos los escritorios y también sobre los que están a pantalla completa, y hacer clic en sus botones nunca le quita el teclado al programa en el que estás.
 

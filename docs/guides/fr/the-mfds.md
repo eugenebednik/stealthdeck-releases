@@ -6,7 +6,7 @@ website: https://stealthdeck.app/fr/
 title: Les MFD
 order: 3
 summary: Ce que montrent les écrans carrés d'un avion de chasse, comment les organiser, en mettre un dans sa propre fenêtre, ou les commander avec un cadre USB.
-translated-from: f345a611a29d9759d9bec8d257bd60bc4586b1c5
+translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
 ---
 
 Les MFD sont les écrans carrés entourés de boutons que l'on voit dans les avions de chasse. Pour les voir, choisissez **MFD** en haut du tableau de bord, sur votre ordinateur, votre téléphone ou votre tablette. Pour revenir, choisissez **Panneau de verre** ou **Sur mesure**. Vous pouvez aussi poser des MFD sur ces deux-là : lisez [Modifier le Panneau de verre](change-the-glass-panel.md).
@@ -59,13 +59,20 @@ Les MFD restent toujours alignés, et aucun n'en cache un autre. Un MFD dans sa 
 
 Cliquez sur la **flèche** dans la barre d'un MFD pour le sortir dans sa propre fenêtre. Placez cette fenêtre où vous voulez : sur un autre moniteur, ou à côté du jeu. StealthDeck la laisse là où vous l'avez mise et l'y rouvre la prochaine fois.
 
+Pour remettre le MFD là d'où il vient, cliquez sur **Remettre à sa place**, en haut de sa fenêtre. Vous pouvez aussi y faire glisser la fenêtre :
+
+- Il vient du tableau de bord de votre ordinateur : faites glisser la fenêtre sur la place vide qu'il y a laissée.
+- Il vient d'un second écran, comme le XENEON EDGE : faites glisser la fenêtre n'importe où sur cet écran.
+
+La place s'éclaire. Relâchez, et le MFD est de retour. Sous Linux, seul le bouton le fait.
+
 Cliquez sur **Fenêtres et cadres USB**, en bas du tableau de bord. **MFD dans leur propre fenêtre** les énumère :
 
 - **Toujours au premier plan** garde la fenêtre au-dessus des autres fenêtres, y compris celle du jeu. C'est activé au départ.
 - Quand **Toujours au premier plan** est activé, choisissez ce que fait un clic dessus :
   - **Les boutons marchent, le jeu garde le focus** : ses boutons marchent pendant que vous jouez. Le jeu garde le clavier et la souris. Avec la souris : maintenez la touche du jeu pour le pointeur de souris, cliquez sur un bouton, relâchez la touche. La commande part alors. Sur un écran tactile, touchez simplement.
   - **Affichage seul** : les clics le traversent jusqu'au jeu, derrière. Pour déplacer à nouveau la fenêtre, repassez sur **Les boutons marchent**.
-- **Le ramener** remet le MFD sur le tableau de bord. Fermer sa fenêtre fait la même chose.
+- **Le ramener** remet le MFD là d'où il vient. Fermer sa fenêtre fait la même chose.
 
 Le jeu ne laisse des fenêtres au-dessus de lui que lorsqu'il tourne en mode **Borderless** (sans bordure) ou **Windowed** (fenêtré), dans ses réglages graphiques. En **Fullscreen** (plein écran), le jeu couvre toutes les fenêtres. Sur un Mac, une telle fenêtre reste au-dessus de vos autres programmes, sur tous les bureaux et même au-dessus de ceux en plein écran, et cliquer sur ses boutons ne prend jamais le clavier au programme où vous êtes.
 

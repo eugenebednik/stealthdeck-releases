@@ -82,6 +82,8 @@ You find the buttons for this in the same place as **Switch buttons on**.
   [Change the Glass panel](change-the-glass-panel.md) says more about both.
 - **Show more or fewer MFDs**: in MFDs, touch **Add an MFD**, or the **×**
   above the one you don't need.
+- **Take an MFD off it**: in MFDs, touch the **arrow** above the MFD, and drag its window to another
+  screen. **Put it back** at the top of that window brings it back here.
 - **Move, add or remove your own tiles**: in Custom, touch **Arrange** at the top. Then drag a tile by
   the dotted bar at its top.
 - **Take StealthDeck off it**: touch **Menu**, then **Close this screen**. To bring it back as it was,

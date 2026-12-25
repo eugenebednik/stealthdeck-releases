@@ -6,7 +6,7 @@ website: https://stealthdeck.app/nl/
 title: Het reisscherm
 order: 10
 summary: Zie bij een kwantumreis vanaf de andere kant van de kamer hoelang het nog duurt, en in grote letters waar je bent aangekomen.
-translated-from: 33308c8360f97ea12278ccfa65bd4d3d257e69cb
+translated-from: 4c58444c59cf03cfd1b1b4756ea8f3702c45f6df
 ---
 
 Een kwantumreis kan even duren. Het reisscherm laat zien hoelang nog, in letters die je vanaf de andere kant van de kamer kunt lezen. Als je aankomt, staat er waar: "Aangekomen" en de plaats, of je eigen woorden.
@@ -52,7 +52,7 @@ Typ onder **Wat er staat als je aankomt** wat je wilt, tot 60 letters. `{place}`
 
 **Hoelang dat blijft staan**: 15 seconden, 30 seconden, of tot je het sluit. Zolang klikken op je computer door het venster gaan, kun je het niet sluiten: dan sluit het vanzelf, uiterlijk na 30 seconden.
 
-**Ook hardop zeggen** spreekt je woorden uit als je aankomt, met de stem van je gesproken waarschuwingen. Dat werkt ook als de gesproken waarschuwingen uit staan. Spreekt geen enkele stem jouw taal, dan zegt StealthDeck zijn eigen woorden in een taal die de stem wel spreekt. Zie [Gesproken waarschuwingen](voice-warnings.md).
+**‘Je bent aangekomen’ hardop zeggen** doet precies dat als je aankomt, met de stem van de boordcomputer en in het Nederlands. Dat werkt ook als de gesproken waarschuwingen uit staan. Je eigen woorden staan alleen op het scherm: de stem is opgenomen en kent ze niet. Zie [Gesproken waarschuwingen](voice-warnings.md).
 
 ## Gaat het niet open?
 
