@@ -6,7 +6,7 @@ website: https://stealthdeck.app/de/
 title: Mach StealthDeck zu deinem
 order: 3
 summary: Erfahre, was du an StealthDeck ändern kannst und welche Anleitung dir zeigt, wie es geht.
-translated-from: 3c144bdc8817b195318ff4caf8cb47caca7887d5
+translated-from: f7300a80c6340fdf82ba164ecebf2112d9cdec5c
 ---
 
 StealthDeck kann aussehen, wie du willst. Glänzendes Glas, flache Karten, klobige Buttons wie am Spielautomaten der 80er, ein grüner Computerbildschirm, dein eigenes Foto hinter allem: Das ist alles möglich. Diese Anleitung sagt dir, was du ändern kannst und wo du nachliest, wie.
@@ -74,6 +74,7 @@ Um mit einem Design von StealthDeck anzufangen, klick darauf und ändere es: Dei
 ## Gut zu wissen
 
 - Ein Design ändert nur das Aussehen. Es kann nie etwas in deinem Spiel drücken, und es ändert nie, was ein Button sendet.
+- **Spieler-Orgs**, in der Liste der Designs, sind die Decks echter Spieler-Orgs. Ein solches Design ändert das ganze Deck: Auch das Glaspanel und die MFDs bekommen die Farben der Org, mit ihrem Logo. **Offiziell** neben dem Namen heißt, dass es von der Org selbst kommt, nicht von CIG. Jedes andere Design stellt alles wieder zurück.
 - Ein Design bringt StealthDeck nie dazu, etwas herunterzuladen. Seine Bilder, Videos und Schriften sind Dateien auf deinem eigenen Computer.
 - Diese Anleitungen stehen auch in StealthDeck: Klick links auf **Hilfe** (im Deck unter **Menü**).
 

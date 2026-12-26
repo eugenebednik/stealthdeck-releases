@@ -68,7 +68,8 @@ also say these out loud: see [Voice warnings](voice-warnings.md).
 - **Add one**: click **Add an MFD**, at the top right. The Deck holds up to 8.
 - **Remove one**: click the **×** in its strip. It asks once more.
 - **Start over**: click **Put the MFDs back**, at the bottom. All of them stand as they did at first.
-  Their pages and windows stay. You see the button once you have moved an MFD or changed its size.
+  Those in windows of their own come back too. Their pages stay. You see the button once you have moved
+  an MFD, changed its size or given it a window of its own.
 
 The MFDs always line up, and none covers another. An MFD in a window of its own leaves an empty
 place on the Deck: it moves the same way. Hold **Shift** with the arrow keys to move or resize four

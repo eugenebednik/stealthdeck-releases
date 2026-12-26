@@ -6,7 +6,7 @@ website: https://stealthdeck.app/nl/
 title: De MFD’s
 order: 3
 summary: Wat de vierkante schermen van een straaljager tonen, hoe je ze indeelt, er een in een eigen venster zet of ze met een USB-frame bedient.
-translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
+translated-from: dba1391e5248eea4d1cdfb4957b8afade954fb03
 ---
 
 MFD’s zijn de vierkante schermen met knoppen eromheen die je kent uit straaljagers. Kies **MFD’s** boven aan het Deck om ze te zien, op je computer, telefoon of tablet. Terug ga je met **Glaspaneel** of **Op maat**. MFD’s kunnen ook over die twee liggen: zie [Het Glaspaneel wijzigen](change-the-glass-panel.md).
@@ -51,7 +51,7 @@ Boven de MFD’s zitten tien waarschuwingslampen, de eigen waarschuwingen van he
 - **De grootte veranderen**: klik op **−** of **+** in de balk, of sleep de hoek rechtsonder. De MFD’s ernaast maken plaats.
 - **Er een toevoegen**: klik rechtsboven op **MFD toevoegen**. Er passen er maximaal 8 op het Deck.
 - **Er een weghalen**: klik op de **×** in de balk. Het wordt nog één keer gevraagd.
-- **Opnieuw beginnen**: klik onderaan op **MFD’s terugzetten**. Ze staan dan allemaal weer zoals in het begin. Hun pagina’s en vensters blijven. Je ziet de knop zodra je een MFD hebt verplaatst of de grootte hebt veranderd.
+- **Opnieuw beginnen**: klik onderaan op **MFD’s terugzetten**. Ze staan dan allemaal weer zoals in het begin. Ook die in een eigen venster komen terug. Hun pagina’s blijven. Je ziet de knop zodra je een MFD hebt verplaatst, de grootte hebt veranderd of het een eigen venster hebt gegeven.
 
 De MFD’s staan altijd netjes uitgelijnd en geen ervan bedekt een andere. Een MFD in een eigen venster laat op het Deck een lege plek achter: die verplaats je net zo. Houd **Shift** ingedrukt met de pijltjestoetsen om vier keer zo ver te verplaatsen of te vergroten. StealthDeck laat de MFD’s staan waar je ze neerzet.
 

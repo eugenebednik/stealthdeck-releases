@@ -136,6 +136,10 @@ StealthDeck refuses a key it does not know, and says which one, so a misspelt `"
 not go unnoticed. (`"colors"` and `"color"` are refused with a hint to write `colours` and
 `colour`.)
 
+A theme file is about the tiles. The themes under **Player Orgs** change the Glass panel and the MFDs
+too, and put the org's logo there: that part is built into StealthDeck, not written in the file. A copy
+of such a theme is a theme of your own, with the org's look on your tiles only.
+
 ## Colours
 
 A colour is written `#RGB`, `#RRGGBB` or `#RRGGBBAA` (the last two digits make it see-through:

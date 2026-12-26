@@ -9,7 +9,7 @@ website: https://stealthdeck.app/es/
 
 # Guías de StealthDeck
 
-Cómo hacer StealthDeck a tu gusto, paso a paso. Estas guías son para StealthDeck 0.1.2. Las mismas guías están en el programa, en **Ayuda**.
+Cómo hacer StealthDeck a tu gusto, paso a paso. Estas guías son para StealthDeck 1.0.2. Las mismas guías están en el programa, en **Ayuda**.
 
 - **[Preparar el juego](set-up-the-game.md)**: Activa en el juego los ajustes que StealthDeck necesita, tanto si se ejecuta en tu PC de juegos como en otro ordenador.
 - **[El panel en tu ordenador](the-deck.md)**: Tres formas de ver y pilotar tu nave, en StealthDeck en tu ordenador. Cuál usar y cómo volver atrás. No hace falta ningún teléfono.

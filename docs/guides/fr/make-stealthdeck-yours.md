@@ -6,7 +6,7 @@ website: https://stealthdeck.app/fr/
 title: StealthDeck à votre goût
 order: 3
 summary: Découvrez ce que vous pouvez changer dans StealthDeck, et quel guide vous montre comment.
-translated-from: 3c144bdc8817b195318ff4caf8cb47caca7887d5
+translated-from: f7300a80c6340fdf82ba164ecebf2112d9cdec5c
 ---
 
 StealthDeck peut prendre l'apparence que vous voulez. Du verre lumineux, des cartes plates, de gros boutons d'arcade des années 80, un écran d'ordinateur vert, votre propre photo derrière tout : tout cela est possible. Ce guide vous dit ce que vous pouvez changer, et où lire comment.
@@ -74,6 +74,7 @@ Pour partir d'un thème fourni avec StealthDeck, cliquez dessus et modifiez-le 
 ## Bon à savoir
 
 - Un thème ne change que l'apparence. Il ne peut jamais appuyer sur quoi que ce soit dans votre jeu, et il ne change jamais ce qu'envoie un bouton.
+- **Orgs de joueurs**, dans la liste des thèmes, ce sont les tableaux de bord de vraies orgs de joueurs. Un tel thème change tout le tableau de bord : le Panneau de verre et les MFD prennent aussi les couleurs de l'org, avec son logo. **Officiel** à côté du nom veut dire qu'il vient de l'org elle-même, pas de CIG. Tout autre thème remet tout comme avant.
 - Un thème ne fait jamais rien télécharger à StealthDeck. Ses images, vidéos et polices sont des fichiers de votre propre ordinateur.
 - Ces guides sont aussi dans StealthDeck : cliquez sur **Aide**, à gauche (sur le tableau de bord, sous **Menu**).
 

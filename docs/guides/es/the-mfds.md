@@ -6,7 +6,7 @@ website: https://stealthdeck.app/es/
 title: Los MFD
 order: 3
 summary: Qué muestran las pantallas cuadradas de un avión de combate, cómo organizarlas, dar a una su propia ventana o pulsarlas con un marco USB.
-translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
+translated-from: dba1391e5248eea4d1cdfb4957b8afade954fb03
 ---
 
 Los MFD son las pantallas cuadradas con botones alrededor que conoces de los aviones de combate. Para verlos, elige **MFD** en la parte superior del panel, en tu ordenador, teléfono o tableta. Para volver, elige **Panel de vidrio** o **A medida**. También puedes poner MFD sobre esas dos vistas: consulta [Cambiar el Panel de vidrio](change-the-glass-panel.md).
@@ -51,7 +51,7 @@ Encima de los MFD hay diez luces de aviso, los avisos del propio juego: energía
 - **Cambiar su tamaño**: haz clic en **−** o **+** en su barra, o arrastra su esquina inferior derecha. Los MFD de al lado le hacen sitio.
 - **Añadir uno**: haz clic en **Añadir un MFD**, arriba a la derecha. En el panel caben hasta 8.
 - **Quitar uno**: haz clic en la **×** de su barra. Pregunta una vez más.
-- **Empezar de nuevo**: haz clic en **Restaurar los MFD**, abajo. Todos vuelven a estar como al principio. Sus páginas y ventanas no cambian. El botón aparece cuando has movido un MFD o cambiado su tamaño.
+- **Empezar de nuevo**: haz clic en **Restaurar los MFD**, abajo. Todos vuelven a estar como al principio. También vuelven los que están en ventanas propias. Sus páginas no cambian. El botón aparece cuando has movido un MFD, cambiado su tamaño o le has dado una ventana propia.
 
 Los MFD siempre quedan alineados y ninguno tapa a otro. Un MFD en su propia ventana deja un hueco vacío en el panel, que se mueve igual. Mantén pulsada **Mayús** con las flechas para mover o cambiar el tamaño cuatro veces más. StealthDeck deja los MFD donde los pusiste.
 

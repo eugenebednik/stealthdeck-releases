@@ -9,7 +9,7 @@ website: https://stealthdeck.app/
 
 # StealthDeck guides
 
-How to make StealthDeck your own, step by step. These guides are for StealthDeck 0.1.2. The same guides are in the program, under **Help**.
+How to make StealthDeck your own, step by step. These guides are for StealthDeck 1.0.2. The same guides are in the program, under **Help**.
 
 - **[Set up the game](guides/set-up-the-game.md)**: Switch on the game settings StealthDeck needs, whether it runs on your gaming PC or on another computer.
 - **[The Deck on your computer](guides/the-deck.md)**: Three ways to see and fly your ship, right in StealthDeck on your computer. Which one to use, and how to go back. No phone needed.

@@ -92,6 +92,10 @@ into your own copy of it, and StealthDeck opens the copy. Or click **Make a copy
 
 - A theme only changes how things look. It can never press anything in your game, and it
   never changes what a button sends.
+- **Player Orgs**, in the list of themes, are the decks of real player orgs. Such a theme changes the
+  whole Deck: the Glass panel and the MFDs get the org's colours too, with its logo. **Official**
+  beside its name means that it comes from the org itself, not from CIG. Any other theme puts
+  everything back.
 - A theme never makes StealthDeck download anything. Its pictures, videos and fonts are files on
   your own computer.
 - These guides are also inside StealthDeck: click **Help** on the left (on the Deck, under **Menu**).

@@ -6,7 +6,7 @@ website: https://stealthdeck.app/de/
 title: Die MFDs
 order: 3
 summary: Was die quadratischen Bildschirme eines Kampfjets zeigen, wie du sie anordnest, einem ein eigenes Fenster gibst oder sie mit einem USB-Rahmen drückst.
-translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
+translated-from: dba1391e5248eea4d1cdfb4957b8afade954fb03
 ---
 
 MFDs sind die quadratischen Bildschirme mit Tasten rundherum, die du aus Kampfjets kennst. Um sie zu sehen, wähle oben im Deck **MFDs**, auf dem Computer, Handy oder Tablet. Zurück geht es mit **Glaspanel** oder **Individuell**. MFDs können auch über diesen beiden liegen: siehe [Das Glaspanel ändern](change-the-glass-panel.md).
@@ -51,7 +51,7 @@ Die Geschwindigkeit erscheint in der Einheit, die du unter **Einstellungen › E
 - **Die Größe ändern**: Klick in der Leiste auf **−** oder **+**, oder zieh die Ecke unten rechts. Die MFDs daneben machen Platz.
 - **Eines hinzufügen**: Klick oben rechts auf **MFD hinzufügen**. Das Deck hat Platz für bis zu 8.
 - **Eines entfernen**: Klick auf das **×** in seiner Leiste. Es fragt noch einmal nach.
-- **Von vorn anfangen**: Klick unten auf **MFDs zurücksetzen**. Dann stehen alle wieder wie am Anfang. Ihre Seiten und Fenster bleiben. Den Button siehst du, sobald du ein MFD verschoben oder seine Größe geändert hast.
+- **Von vorn anfangen**: Klick unten auf **MFDs zurücksetzen**. Dann stehen alle wieder wie am Anfang. Auch die in eigenen Fenstern kommen zurück. Ihre Seiten bleiben. Den Button siehst du, sobald du ein MFD verschoben, seine Größe geändert oder ihm ein eigenes Fenster gegeben hast.
 
 Die MFDs stehen immer sauber ausgerichtet, und keines verdeckt ein anderes. Ein MFD in einem eigenen Fenster lässt auf dem Deck einen leeren Platz: Den verschiebst du genauso. Halt mit den Pfeiltasten die **Umschalttaste**, dann geht es viermal so weit. StealthDeck lässt die MFDs dort, wo du sie hingestellt hast.
 

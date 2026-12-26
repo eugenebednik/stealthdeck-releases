@@ -6,7 +6,7 @@ website: https://stealthdeck.app/nl/
 title: Maak StealthDeck helemaal van jezelf
 order: 3
 summary: Ontdek wat je in StealthDeck kunt veranderen, en welke handleiding laat zien hoe.
-translated-from: 3c144bdc8817b195318ff4caf8cb47caca7887d5
+translated-from: f7300a80c6340fdf82ba164ecebf2112d9cdec5c
 ---
 
 StealthDeck kan eruitzien zoals jij wilt. Glanzend glas, platte kaarten, dikke arcadeknoppen uit de jaren 80, een groen computerscherm, je eigen foto achter alles: het kan allemaal. Deze handleiding vertelt je wat je kunt veranderen, en waar je leest hoe.
@@ -74,6 +74,7 @@ Wil je beginnen met een thema dat bij StealthDeck hoort, klik er dan op en veran
 ## Goed om te weten
 
 - Een thema verandert alleen hoe dingen eruitzien. Het kan nooit iets in je spel indrukken, en het verandert nooit wat een knop verstuurt.
+- **Spelersorgs**, in de lijst met thema's, zijn de Decks van echte spelersorgs. Zo'n thema verandert het hele Deck: ook het Glaspaneel en de MFD's krijgen de kleuren van de org, met haar logo. **Officieel** naast de naam betekent dat het van de org zelf komt, niet van CIG. Elk ander thema zet alles weer terug.
 - Een thema laat StealthDeck nooit iets downloaden. De afbeeldingen, video's en lettertypen erin zijn bestanden van je eigen computer.
 - Deze handleidingen zitten ook in StealthDeck: klik links op **Help** (op het Deck onder **Menu**).
 

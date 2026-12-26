@@ -6,7 +6,7 @@ website: https://stealthdeck.app/fr/
 title: Les MFD
 order: 3
 summary: Ce que montrent les écrans carrés d'un avion de chasse, comment les organiser, en mettre un dans sa propre fenêtre, ou les commander avec un cadre USB.
-translated-from: a1fdb75bd22d79970651f6f1c8bf6623471699b8
+translated-from: dba1391e5248eea4d1cdfb4957b8afade954fb03
 ---
 
 Les MFD sont les écrans carrés entourés de boutons que l'on voit dans les avions de chasse. Pour les voir, choisissez **MFD** en haut du tableau de bord, sur votre ordinateur, votre téléphone ou votre tablette. Pour revenir, choisissez **Panneau de verre** ou **Sur mesure**. Vous pouvez aussi poser des MFD sur ces deux-là : lisez [Modifier le Panneau de verre](change-the-glass-panel.md).
@@ -51,7 +51,7 @@ Au-dessus des MFD se trouvent dix voyants d'alerte. Ce sont les alertes du jeu l
 - **Changer sa taille** : cliquez sur **−** ou **+** dans sa barre, ou faites glisser son coin inférieur droit. Les MFD voisins lui font de la place.
 - **En ajouter un** : cliquez sur **Ajouter un MFD**, en haut à droite. Le tableau de bord en contient jusqu'à 8.
 - **En retirer un** : cliquez sur la **×** de sa barre. Une confirmation est demandée.
-- **Repartir du début** : cliquez sur **Rétablir les MFD**, en bas. Ils se retrouvent tous comme au départ. Leurs pages et leurs fenêtres ne changent pas. Le bouton apparaît dès que vous avez déplacé un MFD ou changé sa taille.
+- **Repartir du début** : cliquez sur **Rétablir les MFD**, en bas. Ils se retrouvent tous comme au départ. Ceux qui ont leur propre fenêtre reviennent aussi. Leurs pages ne changent pas. Le bouton apparaît dès que vous avez déplacé un MFD, changé sa taille ou ouvert un MFD dans sa propre fenêtre.
 
 Les MFD restent toujours alignés, et aucun n'en cache un autre. Un MFD dans sa propre fenêtre laisse un emplacement vide sur le tableau de bord : il se déplace de la même façon. Maintenez **Maj** avec les touches fléchées pour déplacer ou redimensionner quatre fois plus vite. StealthDeck laisse les MFD là où vous les avez mis.
 
