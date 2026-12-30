@@ -9,7 +9,7 @@ website: https://stealthdeck.app/de/
 
 # StealthDeck-Anleitungen
 
-So machst du StealthDeck zu deinem, Schritt für Schritt. Diese Anleitungen gelten für StealthDeck 1.0.2. Dieselben Anleitungen findest du im Programm unter **Hilfe**.
+So machst du StealthDeck zu deinem, Schritt für Schritt. Diese Anleitungen gelten für StealthDeck 1.0.3. Dieselben Anleitungen findest du im Programm unter **Hilfe**.
 
 - **[Das Spiel einrichten](set-up-the-game.md)**: Schalte im Spiel ein, was StealthDeck braucht, egal ob es auf deinem Gaming-PC oder auf einem anderen Computer läuft.
 - **[Das Deck auf deinem Computer](the-deck.md)**: Drei Arten, dein Schiff zu sehen und zu steuern, direkt in StealthDeck auf deinem Computer. Welche du nimmst und wie du zurückkommst. Ohne Handy.

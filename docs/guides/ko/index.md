@@ -9,7 +9,7 @@ website: https://stealthdeck.app/ko/
 
 # StealthDeck 가이드
 
-StealthDeck을 내 마음대로 꾸미는 방법을 단계별로 알려 드립니다. 이 가이드는 StealthDeck 1.0.2용입니다. 같은 가이드가 프로그램의 **도움말**에도 있습니다.
+StealthDeck을 내 마음대로 꾸미는 방법을 단계별로 알려 드립니다. 이 가이드는 StealthDeck 1.0.3용입니다. 같은 가이드가 프로그램의 **도움말**에도 있습니다.
 
 - **[게임 설정하기](set-up-the-game.md)**: 게임용 PC에서 쓰든 다른 컴퓨터에서 쓰든, StealthDeck에 필요한 게임 설정을 켭니다.
 - **[컴퓨터의 계기판](the-deck.md)**: 컴퓨터의 StealthDeck에서 바로 함선을 보고 조종하는 세 가지 방법입니다. 어느 것을 쓸지, 어떻게 돌아오는지 알려 줍니다. 휴대폰은 필요 없습니다.

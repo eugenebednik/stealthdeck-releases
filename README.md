@@ -12,7 +12,7 @@
 
 ## What it is
 
-StealthDeck is a program for your computer. It runs beside the game and shows a deck on any screen you have: in a window, on a second monitor, or on a touchscreen. An app for your phones and tablets is coming soon.
+StealthDeck is a program for your computer. It runs beside the game and shows a deck on any screen you have: in a window, on a second monitor, or on a touchscreen. An app for iPhone and iPad is in the App Store, and one for Android is coming.
 
 It gets its readings from Game Telemetry, a setting in Star Citizen that you switch on yourself. It changes no game files, and it knows only what the game tells about you and your own ship.
 
@@ -57,7 +57,7 @@ A warning flashes on every screen: low altitude, pull up, collision, missile and
 
 More from a real flight is on the website: [stealthdeck.app/gallery](https://stealthdeck.app/gallery/#real-flight).
 
-### Coming soon: on your phone and tablet
+### On your phone and tablet
 
 <p>
 <img src="pictures/phone-glass-panel.jpg" width="32%" alt="The Glass panel on an iPhone.">
@@ -77,7 +77,7 @@ Open the [newest release](https://github.com/eugenebednik/stealthdeck-releases/r
 
 The game itself runs on Windows. StealthDeck can run on the same PC, or on another computer in your home that reads the game over your home network.
 
-The app for iPhone, iPad and Android is on its way to the stores. [stealthdeck.app](https://stealthdeck.app/get/) shows what is out.
+The app for iPhone and iPad is in the [App Store](https://apps.apple.com/app/id6851238557), free (not in France yet). The app for Android is still being tested. [stealthdeck.app](https://stealthdeck.app/get/) shows what is out.
 
 ## Before you install it
 
