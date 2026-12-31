@@ -77,6 +77,8 @@ Open the [newest release](https://github.com/eugenebednik/stealthdeck-releases/r
 
 The game itself runs on Windows. StealthDeck can run on the same PC, or on another computer in your home that reads the game over your home network.
 
+On Windows, you can also get StealthDeck from the [Microsoft Store](https://apps.microsoft.com/detail/XP9CMNN86V5CMD), free.
+
 The app for iPhone and iPad is in the [App Store](https://apps.apple.com/app/id6851238557), free (not in France yet). The app for Android is still being tested. [stealthdeck.app](https://stealthdeck.app/get/) shows what is out.
 
 ## Before you install it
