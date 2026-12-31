@@ -9,7 +9,7 @@ website: https://stealthdeck.app/fr/
 
 # Guides de StealthDeck
 
-Comment personnaliser StealthDeck, pas à pas. Ces guides sont pour StealthDeck 1.0.3. Les mêmes guides se trouvent dans le programme, sous **Aide**.
+Comment personnaliser StealthDeck, pas à pas. Ces guides sont pour StealthDeck 1.0.4. Les mêmes guides se trouvent dans le programme, sous **Aide**.
 
 - **[Préparer le jeu](set-up-the-game.md)**: Activez dans le jeu les options dont StealthDeck a besoin, qu'il tourne sur votre PC de jeu ou sur un autre ordinateur.
 - **[Le tableau de bord sur votre ordinateur](the-deck.md)**: Trois façons de voir et de piloter votre vaisseau, dans StealthDeck sur votre ordinateur. Laquelle choisir, et comment revenir en arrière. Aucun téléphone nécessaire.

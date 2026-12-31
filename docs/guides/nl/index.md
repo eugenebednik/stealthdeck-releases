@@ -9,7 +9,7 @@ website: https://stealthdeck.app/nl/
 
 # StealthDeck-handleidingen
 
-Hoe je StealthDeck helemaal van jezelf maakt, stap voor stap. Deze handleidingen zijn voor StealthDeck 1.0.3. Dezelfde handleidingen staan in het programma, onder **Help**.
+Hoe je StealthDeck helemaal van jezelf maakt, stap voor stap. Deze handleidingen zijn voor StealthDeck 1.0.4. Dezelfde handleidingen staan in het programma, onder **Help**.
 
 - **[Het spel instellen](set-up-the-game.md)**: Zet in het spel de instellingen aan die StealthDeck nodig heeft, of het nu op je gaming-pc of op een andere computer draait.
 - **[Het Deck op je computer](the-deck.md)**: Drie manieren om je schip te zien en te besturen, in StealthDeck op je computer. Welke je kiest en hoe je teruggaat. Geen telefoon nodig.

@@ -9,7 +9,7 @@ website: https://stealthdeck.app/ja/
 
 # StealthDeck ガイド
 
-StealthDeck を自分好みにする方法を、手順を追って説明します。このガイドは StealthDeck 1.0.3 用です。同じガイドはアプリの **ヘルプ** にもあります。
+StealthDeck を自分好みにする方法を、手順を追って説明します。このガイドは StealthDeck 1.0.4 用です。同じガイドはアプリの **ヘルプ** にもあります。
 
 - **[ゲームを設定する](set-up-the-game.md)**: ゲーム用 PC で使う場合も、別のコンピューターで使う場合も、StealthDeck に必要なゲームの設定をオンにします。
 - **[コンピューターのデッキ](the-deck.md)**: コンピューターの StealthDeck で船の状態を見て操作する、3 つの方法。どれを使うか、どうやって戻るか。スマートフォンは要りません。
